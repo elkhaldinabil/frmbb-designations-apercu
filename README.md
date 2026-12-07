@@ -1,6 +1,6 @@
 # FRMBB – Désignations des officiels (aperçu)
 
-Aperçu de l’application des désignations de la Commission d’Arbitrage de la Fédération Royale Marocaine de Basketball, vue avec un compte « Consultation ».
+Aperçu cliquable de l’application des désignations de la Commission d’Arbitrage de la Fédération Royale Marocaine de Basketball, vue avec un compte « Consultation ».
 
 - Matchs de la saison 2026-2027 et leurs désignations (arbitre, aides, commissaire).
 - Kilométrage et frais calculés automatiquement.
