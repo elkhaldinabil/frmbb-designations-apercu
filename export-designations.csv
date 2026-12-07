@@ -1,0 +1,746 @@
+﻿Date;Heure;N°;Compétition;Rencontre;Ville;Salle;Poste;Officiel;"Ville officiel";"Km A/R";Indemnité;Nuitée;"Frais (DH)";"Part club A";"Part club B";Statut
+05/10/2026;19:00;;SCDEXH;"FUS – MAS";Salé;"SALLE BOUAZZAOUI";Arbitre;"Driouach Imad";Rabat;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+05/10/2026;19:00;;SCDEXH;"FUS – MAS";Salé;"SALLE BOUAZZAOUI";"1er aide arbitre";"Ben khadra Asmae";Salé;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+05/10/2026;19:00;;SCDEXH;"FUS – MAS";Salé;"SALLE BOUAZZAOUI";"2ème aide arbitre";"SIDKI MOHAMED";Nouaceur;282;600,00;300,00;1323,00;811,50;511,50;Confirmée
+05/10/2026;19:00;;SCDEXH;"FUS – MAS";Salé;"SALLE BOUAZZAOUI";"3ème aide arbitre";"Midoul Karim";Tanger;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+05/10/2026;19:00;;SCDEXH;"FUS – MAS";Salé;"SALLE BOUAZZAOUI";Commissaire;"MASSAOUDI CHAOUKI";Meknès;306;600,00;300,00;1359,00;829,50;529,50;Confirmée
+11/10/2026;13:00;;DEXH;"WAC – ASE";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"Elberkoussi Hassan";Rabat;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+11/10/2026;13:00;;DEXH;"WAC – ASE";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"Aitaziza Abdellatif";Salé;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+11/10/2026;13:00;;DEXH;"WAC – ASE";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"2ème aide arbitre";"EL MACHROUH YOUSSEF";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+11/10/2026;13:00;;DEXH;"WAC – ASE";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"CHLIF ABDELILAH";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+11/10/2026;17:00;;DEXH;"ASC – ASS";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"SIDKI MOHAMED";Nouaceur;70;600,00;300,00;1005,00;652,50;352,50;Confirmée
+11/10/2026;17:00;;DEXH;"ASC – ASS";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"RACHDI AHMED";Marrakech;496;600,00;300,00;1644,00;972,00;672,00;Confirmée
+11/10/2026;17:00;;DEXH;"ASC – ASS";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"2ème aide arbitre";"Midoul Karim";Tanger;642;600,00;300,00;1863,00;1081,50;781,50;Confirmée
+11/10/2026;17:00;;DEXH;"ASC – ASS";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"ziyad mohammed";Kénitra;296;600,00;300,00;1344,00;822,00;522,00;Confirmée
+11/10/2026;18:00;;DEXH;"MTB – MAS";Tanger;"SALLE ZIATEN";Arbitre;"Mourad Moulni";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+11/10/2026;18:00;;DEXH;"MTB – MAS";Tanger;"SALLE ZIATEN";"1er aide arbitre";"ELMAILOUDI MOUNSIF";Tanger;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+11/10/2026;18:00;;DEXH;"MTB – MAS";Tanger;"SALLE ZIATEN";"2ème aide arbitre";"HACHAMI zakariya";Meknès;550;600,00;300,00;1725,00;1012,50;712,50;Confirmée
+11/10/2026;18:00;;DEXH;"MTB – MAS";Tanger;"SALLE ZIATEN";Commissaire;"Boussetta chahinaz";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+11/10/2026;19:00;;DEXH;"FUS – RSB";Salé;"SALLE BOUAZZAOUI";Arbitre;"Filali Mouhim Youssef";Fès;414;600,00;300,00;1521,00;910,50;610,50;Confirmée
+11/10/2026;19:00;;DEXH;"FUS – RSB";Salé;"SALLE BOUAZZAOUI";"1er aide arbitre";"EL FALLAH Fatima ez-zahra";"El jadida";390;600,00;300,00;1485,00;892,50;592,50;Confirmée
+11/10/2026;19:00;;DEXH;"FUS – RSB";Salé;"SALLE BOUAZZAOUI";"2ème aide arbitre";"BERRAD OUSSAMA";Rabat;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+11/10/2026;19:00;;DEXH;"FUS – RSB";Salé;"SALLE BOUAZZAOUI";Commissaire;"DILMI ECHIKH";Salé;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+12/10/2026;17:00;;DEXH;"KACM – AS FAR";Marrakech;"SALLE ZERKTOUNI";Arbitre;"Saoud faical";Agadir;538;600,00;300,00;1707,00;1003,50;703,50;Confirmée
+12/10/2026;17:00;;DEXH;"KACM – AS FAR";Marrakech;"SALLE ZERKTOUNI";"1er aide arbitre";"Fanidi Hamza";Casablanca;496;600,00;300,00;1644,00;972,00;672,00;Confirmée
+12/10/2026;17:00;;DEXH;"KACM – AS FAR";Marrakech;"SALLE ZERKTOUNI";"2ème aide arbitre";"elhif soufiane";Agadir;538;600,00;300,00;1707,00;1003,50;703,50;Confirmée
+12/10/2026;17:00;;DEXH;"KACM – AS FAR";Marrakech;"SALLE ZERKTOUNI";Commissaire;"CHEKRI RACHID";Marrakech;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+12/10/2026;19:00;;DEXH;"IRT – CODM";Tanger;"SALLE ZIATEN";Arbitre;"Driouach Imad";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+12/10/2026;19:00;;DEXH;"IRT – CODM";Tanger;"SALLE ZIATEN";"1er aide arbitre";"Addi Imad";Casablanca;642;600,00;300,00;1863,00;1081,50;781,50;Confirmée
+12/10/2026;19:00;;DEXH;"IRT – CODM";Tanger;"SALLE ZIATEN";"2ème aide arbitre";"Boutarchi Rida";Casablanca;642;600,00;300,00;1863,00;1081,50;781,50;Confirmée
+12/10/2026;19:00;;DEXH;"IRT – CODM";Tanger;"SALLE ZIATEN";Commissaire;"Darif Redouane";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+17/10/2026;15:00;;DEXH;"ASE – MTB";Essaouira;"SALLE OMNISPORTS";Arbitre;"Saoud faical";Agadir;366;600,00;300,00;1449,00;874,50;574,50;Confirmée
+17/10/2026;15:00;;DEXH;"ASE – MTB";Essaouira;"SALLE OMNISPORTS";"1er aide arbitre";"Tizi Brahim";Agadir;366;600,00;300,00;1449,00;874,50;574,50;Confirmée
+17/10/2026;15:00;;DEXH;"ASE – MTB";Essaouira;"SALLE OMNISPORTS";"2ème aide arbitre";"EL FALLAH Fatima ez-zahra";"El jadida";528;600,00;300,00;1692,00;996,00;696,00;Confirmée
+17/10/2026;15:00;;DEXH;"ASE – MTB";Essaouira;"SALLE OMNISPORTS";Commissaire;"Mabrouk Aziz";Essaouira;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+17/10/2026;17:00;;DEXH;"FUS – ASC";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"Bouhabba Zouhir";Mohammedia;62;600,00;300,00;993,00;646,50;346,50;Confirmée
+17/10/2026;17:00;;DEXH;"FUS – ASC";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"BELHAJ ABDELLATIF";Rabat;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+17/10/2026;17:00;;DEXH;"FUS – ASC";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"2ème aide arbitre";"Addi Imad";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+17/10/2026;17:00;;DEXH;"FUS – ASC";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"Zouina Abdellah";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Envoyée
+17/10/2026;18:00;;DEXH;"MAS – IRT";Fès;"SALLE 11 JANVIER";Arbitre;"Lyazili Karim";Rabat;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+17/10/2026;18:00;;DEXH;"MAS – IRT";Fès;"SALLE 11 JANVIER";"1er aide arbitre";"Ellouizi Ismail";Kénitra;422;600,00;300,00;1533,00;916,50;616,50;Confirmée
+17/10/2026;18:00;;DEXH;"MAS – IRT";Fès;"SALLE 11 JANVIER";"2ème aide arbitre";"BERRAD OUSSAMA";Rabat;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+17/10/2026;18:00;;DEXH;"MAS – IRT";Fès;"SALLE 11 JANVIER";Commissaire;"FERGAG ADIL";Fès;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+18/10/2026;12:00;;DEXD;"CSYG – ASG";"Sidi Slimane";"SALLE OMNISPORTS";Arbitre;"Benmoussa Mourad";Rabat;236;600,00;300,00;1254,00;777,00;477,00;Confirmée
+18/10/2026;12:00;;DEXD;"CSYG – ASG";"Sidi Slimane";"SALLE OMNISPORTS";"1er aide arbitre";"BOUZIANE AZIZ";Salé;220;600,00;300,00;1230,00;765,00;465,00;Confirmée
+18/10/2026;12:00;;DEXD;"CSYG – ASG";"Sidi Slimane";"SALLE OMNISPORTS";Commissaire;"El amrani Moula hicham";Kénitra;238;600,00;300,00;1257,00;778,50;478,50;Confirmée
+18/10/2026;15:00;;DEXD;"JOO – FUS";Rabat;"SALLE IBN ROCHD";Arbitre;"Boutarchi Rida";Casablanca;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+18/10/2026;15:00;;DEXD;"JOO – FUS";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"Elouaggadi Fatima";Salé;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+18/10/2026;15:00;;DEXD;"JOO – FUS";Rabat;"SALLE IBN ROCHD";Commissaire;"AMELLAL KHALID";Kénitra;114;600,00;300,00;1071,00;685,50;385,50;Envoyée
+18/10/2026;15:00;;DEXD;"AUIB – AS FAR";Imzouren;"SALLE OMNISPORTS";Arbitre;"KADDOURI NABIL";Taza;304;600,00;300,00;1356,00;828,00;528,00;Confirmée
+18/10/2026;15:00;;DEXD;"AUIB – AS FAR";Imzouren;"SALLE OMNISPORTS";"1er aide arbitre";"Azzaoui Mohammed";Berkane;410;600,00;300,00;1515,00;907,50;607,50;Confirmée
+18/10/2026;15:00;;DEXD;"AUIB – AS FAR";Imzouren;"SALLE OMNISPORTS";Commissaire;"Boumediene Fouad";"Al Hoceima";50;600,00;300,00;975,00;637,50;337,50;Confirmée
+18/10/2026;16:00;;DEXD;"CODM – IRT";Meknès;"SALLE AL MASSIRA";Arbitre;"Drissi Mohammed";Rabat;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+18/10/2026;16:00;;DEXD;"CODM – IRT";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"Fanidi Hamza";Casablanca;502;600,00;300,00;1653,00;976,50;676,50;Confirmée
+18/10/2026;16:00;;DEXD;"CODM – IRT";Meknès;"SALLE AL MASSIRA";Commissaire;"Khalid Yousfi";Fès;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+18/10/2026;17:00;;DEXH;"RSB – WAC";Berkane;"SALLE MOULAY EL HASSAN";Arbitre;"radouane Hatim";Fès;690;600,00;300,00;1935,00;1117,50;817,50;Confirmée
+18/10/2026;17:00;;DEXH;"RSB – WAC";Berkane;"SALLE MOULAY EL HASSAN";"1er aide arbitre";"Hamama Ahmed";Salé;1060;600,00;300,00;2490,00;1395,00;1095,00;Confirmée
+18/10/2026;17:00;;DEXH;"RSB – WAC";Berkane;"SALLE MOULAY EL HASSAN";"2ème aide arbitre";"Mourad Moulni";Rabat;1074;600,00;300,00;2511,00;1405,50;1105,50;Confirmée
+18/10/2026;17:00;;DEXH;"RSB – WAC";Berkane;"SALLE MOULAY EL HASSAN";Commissaire;"Kannou Mohamed";Nador;172;600,00;300,00;1158,00;729,00;429,00;Confirmée
+18/10/2026;17:00;;DEXD;"KACM – ASC";Marrakech;"SALLE ZERKTOUNI";Arbitre;"Khaled Ilias";"Beni Mellal";402;600,00;300,00;1503,00;901,50;601,50;Confirmée
+18/10/2026;17:00;;DEXD;"KACM – ASC";Marrakech;"SALLE ZERKTOUNI";"1er aide arbitre";"Mtilk Ayoub";Demnate;696;600,00;300,00;1944,00;1122,00;822,00;Confirmée
+18/10/2026;17:00;;DEXD;"KACM – ASC";Marrakech;"SALLE ZERKTOUNI";Commissaire;"TAHIRI ALAOUI Moulay hicham";Marrakech;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+18/10/2026;18:00;;DEXH;"CODM – KACM";Meknès;"SALLE AL MASSIRA";Arbitre;"Ben khadra Asmae";Salé;306;600,00;300,00;1359,00;829,50;529,50;Confirmée
+18/10/2026;18:00;;DEXH;"CODM – KACM";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"SIDKI MOHAMED";Nouaceur;572;600,00;300,00;1758,00;1029,00;729,00;Confirmée
+18/10/2026;18:00;;DEXH;"CODM – KACM";Meknès;"SALLE AL MASSIRA";"2ème aide arbitre";"Elberkoussi Hassan";Rabat;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+18/10/2026;18:00;;DEXH;"CODM – KACM";Meknès;"SALLE AL MASSIRA";Commissaire;"ziyad mohammed";Kénitra;324;600,00;300,00;1386,00;843,00;543,00;Confirmée
+18/10/2026;19:00;;DEXD;"MTB – MAT";Tanger;"SALLE ZIATEN";Arbitre;"Oucheikh Nabil";Tanger;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+18/10/2026;19:00;;DEXD;"MTB – MAT";Tanger;"SALLE ZIATEN";"1er aide arbitre";"ELMAILOUDI MOUNSIF";Tanger;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+18/10/2026;19:00;;DEXD;"MTB – MAT";Tanger;"SALLE ZIATEN";Commissaire;"El-Badaoui amine";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+19/10/2026;19:00;;DEXH;"AS FAR – ASS";Salé;"SALLE BOUAZZAOUI";Arbitre;"Akaskous Khadija";Essaouira;918;600,00;300,00;2277,00;1288,50;988,50;Confirmée
+19/10/2026;19:00;;DEXH;"AS FAR – ASS";Salé;"SALLE BOUAZZAOUI";"1er aide arbitre";"Serghini Amine";Mohammedia;150;600,00;300,00;1125,00;712,50;412,50;Confirmée
+19/10/2026;19:00;;DEXH;"AS FAR – ASS";Salé;"SALLE BOUAZZAOUI";"2ème aide arbitre";"Midoul Karim";Tanger;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+19/10/2026;19:00;;DEXH;"AS FAR – ASS";Salé;"SALLE BOUAZZAOUI";Commissaire;"Benchrif Benaissa";Rabat;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+23/10/2026;19:00;;DEXH;"ASS – CODM";Salé;"SALLE BOUAZZAOUI";Arbitre;"SIDKI MOHAMED";Nouaceur;282;600,00;300,00;1323,00;811,50;511,50;Confirmée
+23/10/2026;19:00;;DEXH;"ASS – CODM";Salé;"SALLE BOUAZZAOUI";"1er aide arbitre";"Ellouizi Ismail";Kénitra;102;600,00;300,00;1053,00;676,50;376,50;Confirmée
+23/10/2026;19:00;;DEXH;"ASS – CODM";Salé;"SALLE BOUAZZAOUI";"2ème aide arbitre";"BERRAD OUSSAMA";Rabat;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+23/10/2026;19:00;;DEXH;"ASS – CODM";Salé;"SALLE BOUAZZAOUI";Commissaire;"MOSTAFA Khantour";Casablanca;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+24/10/2026;16:00;;DEXH;"MTB – RSB";Tanger;"SALLE ZIATEN";Arbitre;"Serghini Amine";Mohammedia;630;600,00;300,00;1845,00;1072,50;772,50;Confirmée
+24/10/2026;16:00;;DEXH;"MTB – RSB";Tanger;"SALLE ZIATEN";"1er aide arbitre";"BELHAJ ABDELLATIF";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+24/10/2026;16:00;;DEXH;"MTB – RSB";Tanger;"SALLE ZIATEN";"2ème aide arbitre";"Aitaziza Abdellatif";Salé;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+24/10/2026;16:00;;DEXH;"MTB – RSB";Tanger;"SALLE ZIATEN";Commissaire;"TAMDITI ABDESELAM";Chefchaouen;250;600,00;300,00;1275,00;787,50;487,50;Confirmée
+24/10/2026;17:00;;DEXH;"ASC – AS FAR";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"Filali Mouhim Youssef";Fès;626;600,00;300,00;1839,00;1069,50;769,50;Confirmée
+24/10/2026;17:00;;DEXH;"ASC – AS FAR";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"HACHAMI zakariya";Meknès;502;600,00;300,00;1653,00;976,50;676,50;Confirmée
+24/10/2026;17:00;;DEXH;"ASC – AS FAR";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"2ème aide arbitre";"RACHDI AHMED";Marrakech;496;600,00;300,00;1644,00;972,00;672,00;Confirmée
+24/10/2026;17:00;;DEXH;"ASC – AS FAR";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"Abdelkrim Garjmi";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+24/10/2026;17:00;;DEXH;"KACM – MAS";Marrakech;"SALLE ZERKTOUNI";Arbitre;"Saoud faical";Agadir;538;600,00;300,00;1707,00;1003,50;703,50;Confirmée
+24/10/2026;17:00;;DEXH;"KACM – MAS";Marrakech;"SALLE ZERKTOUNI";"1er aide arbitre";"BELAKHDAR MOHAMMED";Essaouira;350;600,00;300,00;1425,00;862,50;562,50;Confirmée
+24/10/2026;17:00;;DEXH;"KACM – MAS";Marrakech;"SALLE ZERKTOUNI";"2ème aide arbitre";"Tizi Brahim";Agadir;538;600,00;300,00;1707,00;1003,50;703,50;Confirmée
+24/10/2026;17:00;;DEXH;"KACM – MAS";Marrakech;"SALLE ZERKTOUNI";Commissaire;"CHEKRI RACHID";Marrakech;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+24/10/2026;18:00;;DEXH;"IRT – ASE";Tanger;"SALLE ZIATEN";Arbitre;"radouane Hatim";Fès;584;600,00;300,00;1776,00;1038,00;738,00;Confirmée
+24/10/2026;18:00;;DEXH;"IRT – ASE";Tanger;"SALLE ZIATEN";"1er aide arbitre";"Hamama Ahmed";Salé;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+24/10/2026;18:00;;DEXH;"IRT – ASE";Tanger;"SALLE ZIATEN";"2ème aide arbitre";"Mourad Moulni";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+24/10/2026;18:00;;DEXH;"IRT – ASE";Tanger;"SALLE ZIATEN";Commissaire;"El-Badaoui amine";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+25/10/2026;14:00;;DEXD;"ASG – KACM";Casablanca;"SALLE COMPLEXE SIDI MOHAMED-Aïn Sebaa";Arbitre;"Salek Khalid";Rabat;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+25/10/2026;14:00;;DEXD;"ASG – KACM";Casablanca;"SALLE COMPLEXE SIDI MOHAMED-Aïn Sebaa";"1er aide arbitre";"EL MACHROUH YOUSSEF";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+25/10/2026;14:00;;DEXD;"ASG – KACM";Casablanca;"SALLE COMPLEXE SIDI MOHAMED-Aïn Sebaa";Commissaire;"raiss abdelaziz";"El jadida";244;600,00;300,00;1266,00;783,00;483,00;Confirmée
+25/10/2026;15:00;;DEXD;"FUS – AUIB";Rabat;"SALLE IBN ROCHD";Arbitre;"OUAGAGUE MOHAMMED";Berrechid;250;600,00;300,00;1275,00;787,50;487,50;Confirmée
+25/10/2026;15:00;;DEXD;"FUS – AUIB";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"Elouaggadi Fatima";Salé;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+25/10/2026;15:00;;DEXD;"FUS – AUIB";Rabat;"SALLE IBN ROCHD";Commissaire;"ELM MASSOUDI ABDERRAZZAK";Rabat;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+25/10/2026;15:00;;DEXD;"AS FAR – CSYG";Salé;"SALLE CENTRE SPORTIF DES FAR";Arbitre;"EL FALLAH Fatima ez-zahra";"El jadida";390;600,00;300,00;1485,00;892,50;592,50;Confirmée
+25/10/2026;15:00;;DEXD;"AS FAR – CSYG";Salé;"SALLE CENTRE SPORTIF DES FAR";"1er aide arbitre";"taik mohamMed";Kénitra;102;600,00;300,00;1053,00;676,50;376,50;Confirmée
+25/10/2026;15:00;;DEXD;"AS FAR – CSYG";Salé;"SALLE CENTRE SPORTIF DES FAR";Commissaire;"BAHADI SAID";Kénitra;102;600,00;300,00;1053,00;676,50;376,50;Confirmée
+25/10/2026;16:00;;DEXD;"IRT – JOO";Tanger;"SALLE ZIATEN";Arbitre;"Tamditi Ihab";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+25/10/2026;16:00;;DEXD;"IRT – JOO";Tanger;"SALLE ZIATEN";"1er aide arbitre";"Drissi Mohammed";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+25/10/2026;16:00;;DEXD;"IRT – JOO";Tanger;"SALLE ZIATEN";Commissaire;"Lahsissene Anas";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+25/10/2026;17:00;;DEXD;"CODM – MTB";Meknès;"SALLE AL MASSIRA";Arbitre;"Benmoussa Mourad";Rabat;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+25/10/2026;17:00;;DEXD;"CODM – MTB";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"BOUZIANE AZIZ";Salé;306;600,00;300,00;1359,00;829,50;529,50;Confirmée
+25/10/2026;17:00;;DEXD;"CODM – MTB";Meknès;"SALLE AL MASSIRA";Commissaire;"Hanafi Nezha";Meknès;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+25/10/2026;17:00;;DEXD;"ASC – MAT";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"Boutarchi Rida";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+25/10/2026;17:00;;DEXD;"ASC – MAT";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"Fanidi Hamza";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+25/10/2026;17:00;;DEXD;"ASC – MAT";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"Atef Fatima";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+26/10/2026;19:00;;DEXH;"WAC – FUS";Casablanca;"SALLE COMPLEXE SPORTIF MED V";Arbitre;"Ben khadra Asmae";Salé;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+26/10/2026;19:00;;DEXH;"WAC – FUS";Casablanca;"SALLE COMPLEXE SPORTIF MED V";"1er aide arbitre";"Elberkoussi Hassan";Rabat;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+26/10/2026;19:00;;DEXH;"WAC – FUS";Casablanca;"SALLE COMPLEXE SPORTIF MED V";"2ème aide arbitre";"Addi Imad";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+26/10/2026;19:00;;DEXH;"WAC – FUS";Casablanca;"SALLE COMPLEXE SPORTIF MED V";Commissaire;"RAISS Mhamed";"Beni Mellal";432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+31/10/2026;15:00;;1DNH;"ACSMM – HUSA";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";Arbitre;"Mtilk Ayoub";Demnate;696;500,00;0,00;1544,00;772,00;772,00;Confirmée
+31/10/2026;15:00;;1DNH;"ACSMM – HUSA";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";"1er aide arbitre";"Bendaoud Yassine";Marrakech;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+31/10/2026;15:00;;1DNH;"ACSMM – HUSA";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";Commissaire;"CHEKRI RACHID";Marrakech;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+31/10/2026;17:00;;DEXH;"FUS – MTB";Rabat;"SALLE IBN YASSINE";Arbitre;"radouane Hatim";Fès;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+31/10/2026;17:00;;DEXH;"FUS – MTB";Rabat;"SALLE IBN YASSINE";"1er aide arbitre";"Hamama Ahmed";Salé;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+31/10/2026;17:00;;DEXH;"FUS – MTB";Rabat;"SALLE IBN YASSINE";"2ème aide arbitre";"ELMAILOUDI MOUNSIF";Tanger;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+31/10/2026;17:00;;DEXH;"FUS – MTB";Rabat;"SALLE IBN YASSINE";Commissaire;"TAMDITI ABDESELAM";Chefchaouen;526;600,00;300,00;1689,00;994,50;694,50;Confirmée
+31/10/2026;17:00;;DEXH;"RSB – IRT";Berkane;"SALLE MOULAY EL HASSAN";Arbitre;"Lyazili Karim";Rabat;1074;600,00;300,00;2511,00;1405,50;1105,50;Confirmée
+31/10/2026;17:00;;DEXH;"RSB – IRT";Berkane;"SALLE MOULAY EL HASSAN";"1er aide arbitre";"Elberkoussi Hassan";Rabat;1074;600,00;300,00;2511,00;1405,50;1105,50;Confirmée
+31/10/2026;17:00;;DEXH;"RSB – IRT";Berkane;"SALLE MOULAY EL HASSAN";"2ème aide arbitre";"Ellouizi Ismail";Kénitra;1066;600,00;300,00;2499,00;1399,50;1099,50;Confirmée
+31/10/2026;17:00;;DEXH;"RSB – IRT";Berkane;"SALLE MOULAY EL HASSAN";Commissaire;"ZEMANI SAMIR";Nador;172;600,00;300,00;1158,00;729,00;429,00;Confirmée
+31/10/2026;18:00;;1DNH;"ASLL – AMBT";Larache;"SALLE MAGHREB EL JADID";Arbitre;"Mohammed oubrahim Badr";Salé;362;500,00;0,00;1043,00;521,50;521,50;Confirmée
+31/10/2026;18:00;;1DNH;"ASLL – AMBT";Larache;"SALLE MAGHREB EL JADID";"1er aide arbitre";"Elmassoudi Hamza";Rabat;350;500,00;0,00;1025,00;512,50;512,50;Confirmée
+31/10/2026;18:00;;1DNH;"ASLL – AMBT";Larache;"SALLE MAGHREB EL JADID";Commissaire;"El amrani Moula hicham";Kénitra;260;500,00;0,00;890,00;445,00;445,00;Confirmée
+01/11/2026;12:00;;1DND;"ASLL – KAC";Larache;"SALLE MAGHREB EL JADID";Arbitre;"Elouaggadi Fatima";Salé;362;500,00;0,00;1043,00;521,50;521,50;Confirmée
+01/11/2026;12:00;;1DND;"ASLL – KAC";Larache;"SALLE MAGHREB EL JADID";"1er aide arbitre";"Azzazi Iqbal";Salé;362;500,00;0,00;1043,00;521,50;521,50;Confirmée
+01/11/2026;12:00;;1DND;"ASLL – KAC";Larache;"SALLE MAGHREB EL JADID";Commissaire;"Benchrif Benaissa";Rabat;350;500,00;0,00;1025,00;512,50;512,50;Confirmée
+01/11/2026;14:00;;1DNH;"RDS – COJ";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"Addi Imad";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;14:00;;1DNH;"RDS – COJ";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"BERRAD OUSSAMA";Rabat;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+01/11/2026;14:00;;1DNH;"RDS – COJ";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"UALD LAMKADDAM MIMOUN";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;14:00;;1DNH;"JOO – F2S";Salé;"SALLE HAY ESSALAM";Arbitre;"Bakkioui oufrassi Chaouki";Tanger;492;500,00;0,00;1238,00;619,00;619,00;Confirmée
+01/11/2026;14:00;;1DNH;"JOO – F2S";Salé;"SALLE HAY ESSALAM";"1er aide arbitre";"YASSIR ELACHHAB";Tanger;492;500,00;0,00;1238,00;619,00;619,00;Confirmée
+01/11/2026;14:00;;1DNH;"JOO – F2S";Salé;"SALLE HAY ESSALAM";Commissaire;"mdarhri alaoui driss";Kénitra;102;500,00;0,00;653,00;326,50;326,50;Confirmée
+01/11/2026;15:00;;1DND;"USF – USTaza";Fès;"SALLE 11 JANVIER";Arbitre;"TAZI YOUSSEF";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DND;"USF – USTaza";Fès;"SALLE 11 JANVIER";"1er aide arbitre";"Zerkouni Hamza";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DND;"USF – USTaza";Fès;"SALLE 11 JANVIER";Commissaire;"FERGAG ADIL";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DND;"IRAN – MAS";Al-Aroui;"SALLE OMNISPORTS";Arbitre;"Azzaoui Mohammed";Berkane;216;500,00;0,00;824,00;412,00;412,00;Confirmée
+01/11/2026;15:00;;1DND;"IRAN – MAS";Al-Aroui;"SALLE OMNISPORTS";"1er aide arbitre";"bandou mimoun";Berkane;216;500,00;0,00;824,00;412,00;412,00;Confirmée
+01/11/2026;15:00;;1DND;"IRAN – MAS";Al-Aroui;"SALLE OMNISPORTS";Commissaire;"Kannou Mohamed";Nador;44;500,00;0,00;566,00;283,00;283,00;Confirmée
+01/11/2026;15:00;;1DND;"AJBB – CPAM";Jrada;"SALLE OMNISPORTS";Arbitre;"IDRI SALMANE";Al-Aroui;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DND;"AJBB – CPAM";Jrada;"SALLE OMNISPORTS";"1er aide arbitre";"EL YAZIDI MOURAD";Nador;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DND;"AJBB – CPAM";Jrada;"SALLE OMNISPORTS";Commissaire;"Alidrissi Mustapha";Nador;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DNH;"ASA – FAS";"Al Hoceima";"SALLE 3 MARS";Arbitre;"FATHI IHSSANE";Meknès;678;500,00;0,00;1517,00;758,50;758,50;Confirmée
+01/11/2026;15:00;;1DNH;"ASA – FAS";"Al Hoceima";"SALLE 3 MARS";"1er aide arbitre";"KADDOURI NABIL";Taza;340;500,00;0,00;1010,00;505,00;505,00;Confirmée
+01/11/2026;15:00;;1DNH;"ASA – FAS";"Al Hoceima";"SALLE 3 MARS";Commissaire;"Badi Ahmed";"Al Hoceima";0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DNH;"USER – CPAM";Errachidia;"SALLE OMNISPORTS";Arbitre;"Menny Samir";Errachidia;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DNH;"USER – CPAM";Errachidia;"SALLE OMNISPORTS";"1er aide arbitre";"KHACHANE OMAR";Tinghir;290;500,00;0,00;935,00;467,50;467,50;Confirmée
+01/11/2026;15:00;;1DNH;"USER – CPAM";Errachidia;"SALLE OMNISPORTS";Commissaire;"ABIDI Lahcen";Errachidia;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DNH;"ACB – MAS2";Berkane;"SALLE MOULAY EL HASSAN";Arbitre;"Trabakha mounir";Taza;466;500,00;0,00;1199,00;599,50;599,50;Confirmée
+01/11/2026;15:00;;1DNH;"ACB – MAS2";Berkane;"SALLE MOULAY EL HASSAN";"1er aide arbitre";"Laafoui Salah eddine";Oujda;138;500,00;0,00;707,00;353,50;353,50;Confirmée
+01/11/2026;15:00;;1DNH;"ACB – MAS2";Berkane;"SALLE MOULAY EL HASSAN";Commissaire;"GAOUAR Mostafa";Oujda;138;500,00;0,00;707,00;353,50;353,50;Confirmée
+01/11/2026;15:00;;1DND;"AMBT – ACMBB";Mdiq;"SALLE LALLA KHADIJA";Arbitre;"Daoudi Abdelali";Tanger;160;500,00;0,00;740,00;370,00;370,00;Confirmée
+01/11/2026;15:00;;1DND;"AMBT – ACMBB";Mdiq;"SALLE LALLA KHADIJA";"1er aide arbitre";"rahban youssef";Tanger;160;500,00;0,00;740,00;370,00;370,00;Confirmée
+01/11/2026;15:00;;1DND;"AMBT – ACMBB";Mdiq;"SALLE LALLA KHADIJA";Commissaire;"El-Badaoui amine";Tétouan;26;500,00;0,00;539,00;269,50;269,50;Confirmée
+01/11/2026;15:00;;1DNH;"ASCEBB – CSBA";Smara;"SALLE OMNISPORTS";Arbitre;"Laroussi Mohammed";Smara;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DNH;"ASCEBB – CSBA";Smara;"SALLE OMNISPORTS";"1er aide arbitre";"naoui fouad";Guelmim;714;500,00;0,00;1571,00;785,50;785,50;Confirmée
+01/11/2026;15:00;;1DNH;"ASCEBB – CSBA";Smara;"SALLE OMNISPORTS";Commissaire;"el alaoui anass";Tantan;456;500,00;0,00;1184,00;592,00;592,00;Confirmée
+01/11/2026;15:00;;1DND;"OCY – AJSS";Youssoufia;"COMPLEXE SPORTIF DAKHLA";Arbitre;"Chrif Bouchra";"Ben Guerir";130;500,00;0,00;695,00;347,50;347,50;Confirmée
+01/11/2026;15:00;;1DND;"OCY – AJSS";Youssoufia;"COMPLEXE SPORTIF DAKHLA";"1er aide arbitre";"LRHAZI houssam";"El Kelaa des Sraghnas";246;500,00;0,00;869,00;434,50;434,50;Confirmée
+01/11/2026;15:00;;1DND;"OCY – AJSS";Youssoufia;"COMPLEXE SPORTIF DAKHLA";Commissaire;"Abdelkrim Garjmi";Casablanca;454;500,00;0,00;1181,00;590,50;590,50;Confirmée
+01/11/2026;15:00;;1DND;"CFB – RCOZ";Berrechid;"SALLE MOULAY RACHID";Arbitre;"El Kassiri Youssef";"El jadida";324;500,00;0,00;986,00;493,00;493,00;Confirmée
+01/11/2026;15:00;;1DND;"CFB – RCOZ";Berrechid;"SALLE MOULAY RACHID";"1er aide arbitre";"OUAGAGUE MOHAMMED";Berrechid;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;15:00;;1DND;"CFB – RCOZ";Berrechid;"SALLE MOULAY RACHID";Commissaire;"Atef Fatima";Casablanca;80;500,00;0,00;620,00;310,00;310,00;Confirmée
+01/11/2026;15:00;;1DNH;"USDM – MSR";Meknès;"SALLE AL MASSIRA";Arbitre;"Benmoussa Mourad";Rabat;320;500,00;0,00;980,00;490,00;490,00;Confirmée
+01/11/2026;15:00;;1DNH;"USDM – MSR";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"BOUZIANE AZIZ";Salé;306;500,00;0,00;959,00;479,50;479,50;Confirmée
+01/11/2026;15:00;;1DNH;"USDM – MSR";Meknès;"SALLE AL MASSIRA";Commissaire;"Khalid Yousfi";Fès;146;500,00;0,00;719,00;359,50;359,50;Confirmée
+01/11/2026;15:00;;DEXD;"MAT – ASG";Tétouan;"SALLE TAIEB AL BAKKALI";Arbitre;"Tamditi Ihab";Tétouan;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+01/11/2026;15:00;;DEXD;"MAT – ASG";Tétouan;"SALLE TAIEB AL BAKKALI";"1er aide arbitre";"Qzibar Abdenasser";Tanger;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+01/11/2026;15:00;;DEXD;"MAT – ASG";Tétouan;"SALLE TAIEB AL BAKKALI";Commissaire;"Lahsissene Anas";Tétouan;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+01/11/2026;15:00;;DEXH;"ASE – KACM";Essaouira;"SALLE OMNISPORTS";Arbitre;"Saoud faical";Agadir;366;600,00;300,00;1449,00;874,50;574,50;Confirmée
+01/11/2026;15:00;;DEXH;"ASE – KACM";Essaouira;"SALLE OMNISPORTS";"1er aide arbitre";"Khaled Ilias";"Beni Mellal";752;600,00;300,00;2028,00;1164,00;864,00;Confirmée
+01/11/2026;15:00;;DEXH;"ASE – KACM";Essaouira;"SALLE OMNISPORTS";"2ème aide arbitre";"elhif soufiane";Agadir;366;600,00;300,00;1449,00;874,50;574,50;Confirmée
+01/11/2026;15:00;;DEXH;"ASE – KACM";Essaouira;"SALLE OMNISPORTS";Commissaire;"Mabrouk Aziz";Essaouira;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+01/11/2026;15:00;;DEXD;"CSYG – FUS";Rabat;"SALLE IBN ROCHD";Arbitre;"HACHAMI zakariya";Meknès;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+01/11/2026;15:00;;DEXD;"CSYG – FUS";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"Mekkaoui alaoui Kamal";Salé;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+01/11/2026;15:00;;DEXD;"CSYG – FUS";Rabat;"SALLE IBN ROCHD";Commissaire;"Rouka Mohamed";Kénitra;114;600,00;300,00;1071,00;685,50;385,50;Confirmée
+01/11/2026;16:00;;1DND;"IRL – WSS";Larache;"SALLE EL MAGHRIB EL JADID";Arbitre;"LAHRIR Hicham";Rabat;350;500,00;0,00;1025,00;512,50;512,50;Confirmée
+01/11/2026;16:00;;1DND;"IRL – WSS";Larache;"SALLE EL MAGHRIB EL JADID";"1er aide arbitre";"Khabous Youssef";Kénitra;260;500,00;0,00;890,00;445,00;445,00;Confirmée
+01/11/2026;16:00;;1DND;"IRL – WSS";Larache;"SALLE EL MAGHRIB EL JADID";Commissaire;"ELM MASSOUDI ABDERRAZZAK";Rabat;350;500,00;0,00;1025,00;512,50;512,50;Confirmée
+01/11/2026;16:00;;1DND;"COJ – ACSMM";"El jadida";"SALLE MOHAMED EL FASSI";Arbitre;"MOUNNA JALAL";"El jadida";0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;16:00;;1DND;"COJ – ACSMM";"El jadida";"SALLE MOHAMED EL FASSI";"1er aide arbitre";"hadoui mourad";Berrechid;324;500,00;0,00;986,00;493,00;493,00;Confirmée
+01/11/2026;16:00;;1DND;"COJ – ACSMM";"El jadida";"SALLE MOHAMED EL FASSI";Commissaire;"EL ASSAL Fouad";"El jadida";0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;16:00;;DEXD;"MTB – ASC";Tanger;"SALLE ZIATEN";Arbitre;"BELHAJ ABDELLATIF";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+01/11/2026;16:00;;DEXD;"MTB – ASC";Tanger;"SALLE ZIATEN";"1er aide arbitre";"taik mohamMed";Kénitra;434;600,00;300,00;1551,00;925,50;625,50;Confirmée
+01/11/2026;16:00;;DEXD;"MTB – ASC";Tanger;"SALLE ZIATEN";Commissaire;"hammou Mohammed";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+01/11/2026;16:00;;DEXD;"KACM – AS FAR";Marrakech;"SALLE ZERKTOUNI";Arbitre;"Serghini Amine";Mohammedia;558;600,00;300,00;1737,00;1018,50;718,50;Confirmée
+01/11/2026;16:00;;DEXD;"KACM – AS FAR";Marrakech;"SALLE ZERKTOUNI";"1er aide arbitre";"BELAKHDAR MOHAMMED";Essaouira;350;600,00;300,00;1425,00;862,50;562,50;Confirmée
+01/11/2026;16:00;;DEXD;"KACM – AS FAR";Marrakech;"SALLE ZERKTOUNI";Commissaire;"CHEKRI RACHID";Marrakech;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+01/11/2026;17:00;;1DNH;"OCY – OCK";Youssoufia;"COMPLEXE SPORTIF DAKHLA";Arbitre;"Rawdi Haitam";Essaouira;386;500,00;0,00;1079,00;539,50;539,50;Confirmée
+01/11/2026;17:00;;1DNH;"OCY – OCK";Youssoufia;"COMPLEXE SPORTIF DAKHLA";"1er aide arbitre";"AIT khouya Ali ABDESSAMAD";Marrakech;242;500,00;0,00;863,00;431,50;431,50;Confirmée
+01/11/2026;17:00;;1DNH;"OCY – OCK";Youssoufia;"COMPLEXE SPORTIF DAKHLA";Commissaire;"BEZZARI Mustapha";Youssoufia;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;17:00;;DEXD;"JOO – CODM";Rabat;"SALLE IBN ROCHD";Arbitre;"Salek Khalid";Rabat;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+01/11/2026;17:00;;DEXD;"JOO – CODM";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"Drissi Mohammed";Rabat;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+01/11/2026;17:00;;DEXD;"JOO – CODM";Rabat;"SALLE IBN ROCHD";Commissaire;"Boussetta chahinaz";Tétouan;574;600,00;300,00;1761,00;1030,50;730,50;Confirmée
+01/11/2026;17:30;;1DND;"ASE – OCS";Essaouira;"SALLE OMNISPORTS";Arbitre;"Ettari Noureddine";Essaouira;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;17:30;;1DND;"ASE – OCS";Essaouira;"SALLE OMNISPORTS";"1er aide arbitre";"Ettaousy Jaouad";Essaouira;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+01/11/2026;17:30;;1DND;"ASE – OCS";Essaouira;"SALLE OMNISPORTS";Commissaire;"Mabrouk Aziz";Essaouira;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+02/11/2026;18:00;;DEXH;"CODM – AS FAR";Meknès;"SALLE AL MASSIRA";Arbitre;"Bouhabba Zouhir";Mohammedia;456;600,00;300,00;1584,00;942,00;642,00;Confirmée
+02/11/2026;18:00;;DEXH;"CODM – AS FAR";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"Addi Imad";Casablanca;502;600,00;300,00;1653,00;976,50;676,50;Confirmée
+02/11/2026;18:00;;DEXH;"CODM – AS FAR";Meknès;"SALLE AL MASSIRA";"2ème aide arbitre";"Fanidi Hamza";Casablanca;502;600,00;300,00;1653,00;976,50;676,50;Confirmée
+02/11/2026;18:00;;DEXH;"CODM – AS FAR";Meknès;"SALLE AL MASSIRA";Commissaire;"Hanafi Nezha";Meknès;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+02/11/2026;19:00;;DEXH;"WAC – ASC";Casablanca;"SALLE COMPLEXE SPORTIF MED V";Arbitre;"SIDKI MOHAMED";Nouaceur;70;600,00;300,00;1005,00;652,50;352,50;Confirmée
+02/11/2026;19:00;;DEXH;"WAC – ASC";Casablanca;"SALLE COMPLEXE SPORTIF MED V";"1er aide arbitre";"Fouad Elbahja";Salé;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+02/11/2026;19:00;;DEXH;"WAC – ASC";Casablanca;"SALLE COMPLEXE SPORTIF MED V";"2ème aide arbitre";"Mourad Moulni";Rabat;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+02/11/2026;19:00;;DEXH;"WAC – ASC";Casablanca;"SALLE COMPLEXE SPORTIF MED V";Commissaire;"ziyad mohammed";Kénitra;296;600,00;300,00;1344,00;822,00;522,00;Confirmée
+02/11/2026;19:00;;DEXH;"MAS – ASS";Fès;"SALLE 11 JANVIER";Arbitre;"Driouach Imad";Rabat;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+02/11/2026;19:00;;DEXH;"MAS – ASS";Fès;"SALLE 11 JANVIER";"1er aide arbitre";"EL FALLAH Fatima ez-zahra";"El jadida";804;600,00;300,00;2106,00;1203,00;903,00;Confirmée
+02/11/2026;19:00;;DEXH;"MAS – ASS";Fès;"SALLE 11 JANVIER";"2ème aide arbitre";"Midoul Karim";Tanger;584;600,00;300,00;1776,00;1038,00;738,00;Confirmée
+02/11/2026;19:00;;DEXH;"MAS – ASS";Fès;"SALLE 11 JANVIER";Commissaire;"Darif Redouane";Rabat;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+02/11/2026;20:00;;1DNH;"RCA – AWIS";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"RACHDI AHMED";Marrakech;496;500,00;0,00;1244,00;622,00;622,00;Confirmée
+02/11/2026;20:00;;1DNH;"RCA – AWIS";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"Boutarchi Rida";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+02/11/2026;20:00;;1DNH;"RCA – AWIS";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"Hatim Mohamed";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+03/11/2026;19:30;;1DND;"CSE-BB – TAS";Casablanca;"SALLE CSE-BB";Arbitre;"Lachheb Khalid";Bouznika;106;500,00;0,00;659,00;329,50;329,50;Confirmée
+03/11/2026;19:30;;1DND;"CSE-BB – TAS";Casablanca;"SALLE CSE-BB";"1er aide arbitre";"Bakkar Mohsin";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+03/11/2026;19:30;;1DND;"CSE-BB – TAS";Casablanca;"SALLE CSE-BB";Commissaire;"Hatim Mohamed";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+03/11/2026;20:00;;1DNH;"WSC – SCCMBB";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"Aitaziza Abdellatif";Salé;212;500,00;0,00;818,00;409,00;409,00;Confirmée
+03/11/2026;20:00;;1DNH;"WSC – SCCMBB";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"EL MACHROUH YOUSSEF";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+03/11/2026;20:00;;1DNH;"WSC – SCCMBB";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"LAHRACH BOUCHaib";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+04/11/2026;20:00;;1DNH;"RSS – CMC";Settat;"SALLE OMNISPORTS";Arbitre;"MERZOUK Mohamed salim";Casablanca;140;500,00;0,00;710,00;355,00;355,00;Confirmée
+04/11/2026;20:00;;1DNH;"RSS – CMC";Settat;"SALLE OMNISPORTS";"1er aide arbitre";"EL ASSAL Ahmed";"El jadida";220;500,00;0,00;830,00;415,00;415,00;Confirmée
+04/11/2026;20:00;;1DNH;"RSS – CMC";Settat;"SALLE OMNISPORTS";Commissaire;"Zouina Abdellah";Casablanca;140;500,00;0,00;710,00;355,00;355,00;Confirmée
+04/11/2026;20:00;;1DND;"WSC – WAC";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"Chadil Bachir";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+04/11/2026;20:00;;1DND;"WSC – WAC";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"NASRADDINE OTHMAN";Nouaceur;70;500,00;0,00;605,00;302,50;302,50;Confirmée
+04/11/2026;20:00;;1DND;"WSC – WAC";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"raiss abdelaziz";"El jadida";244;500,00;0,00;866,00;433,00;433,00;Confirmée
+06/11/2026;19:00;;DEXH;"IRT – FUS";Tanger;"SALLE ZIATEN";Arbitre;"Bouhabba Zouhir";Mohammedia;630;600,00;300,00;1845,00;1072,50;772,50;Confirmée
+06/11/2026;19:00;;DEXH;"IRT – FUS";Tanger;"SALLE ZIATEN";"1er aide arbitre";"Driouach Imad";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+06/11/2026;19:00;;DEXH;"IRT – FUS";Tanger;"SALLE ZIATEN";"2ème aide arbitre";"Boutarchi Rida";Casablanca;642;600,00;300,00;1863,00;1081,50;781,50;Confirmée
+06/11/2026;19:00;;DEXH;"IRT – FUS";Tanger;"SALLE ZIATEN";Commissaire;"DILMI ECHIKH";Salé;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+07/11/2026;14:00;;1DNH;"OCK – ACSMM";Khouribga;"SALLE AL AMAL";Arbitre;"EL MACHROUH YOUSSEF";Casablanca;240;500,00;0,00;860,00;430,00;430,00;Confirmée
+07/11/2026;14:00;;1DNH;"OCK – ACSMM";Khouribga;"SALLE AL AMAL";"1er aide arbitre";"BELHAJ Achraf";Casablanca;240;500,00;0,00;860,00;430,00;430,00;Confirmée
+07/11/2026;14:00;;1DNH;"OCK – ACSMM";Khouribga;"SALLE AL AMAL";Commissaire;"Abdelkrim Garjmi";Casablanca;240;500,00;0,00;860,00;430,00;430,00;Confirmée
+07/11/2026;15:00;;1DNH;"MAS2 – USER";Fès;"SALLE MAGHREB EL FASSI";Arbitre;"Hamama Ahmed";Salé;414;500,00;0,00;1121,00;560,50;560,50;Confirmée
+07/11/2026;15:00;;1DNH;"MAS2 – USER";Fès;"SALLE MAGHREB EL FASSI";"1er aide arbitre";"taik mohamMed";Kénitra;422;500,00;0,00;1133,00;566,50;566,50;Confirmée
+07/11/2026;15:00;;1DNH;"MAS2 – USER";Fès;"SALLE MAGHREB EL FASSI";Commissaire;"FERGAG ADIL";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+07/11/2026;15:00;;1DNH;"CSBA – OCY";Agadir;"SALLE COUVERTE QODS";Arbitre;"Seffane Mohamed";Agadir;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+07/11/2026;15:00;;1DNH;"CSBA – OCY";Agadir;"SALLE COUVERTE QODS";"1er aide arbitre";"bakkas nasser";Agadir;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+07/11/2026;15:00;;1DNH;"CSBA – OCY";Agadir;"SALLE COUVERTE QODS";Commissaire;"echchelh redouane";Agadir;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+07/11/2026;15:00;;1DND;"KAC – IRL";Kénitra;"SALLE HAUT";Arbitre;"Aghmam Anwar";Temara;122;500,00;0,00;683,00;341,50;341,50;Confirmée
+07/11/2026;15:00;;1DND;"KAC – IRL";Kénitra;"SALLE HAUT";"1er aide arbitre";"Elidrissi elbouanani Oussama";Rabat;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+07/11/2026;15:00;;1DND;"KAC – IRL";Kénitra;"SALLE HAUT";Commissaire;"Darif Redouane";Rabat;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+07/11/2026;15:00;;1DNH;"MSR – JOO";Rabat;"SALLE AL MAMOUNE";Arbitre;"Benmoussa Mourad";Rabat;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+07/11/2026;15:00;;1DNH;"MSR – JOO";Rabat;"SALLE AL MAMOUNE";"1er aide arbitre";"Mekkaoui alaoui Kamal";Salé;28;500,00;0,00;542,00;271,00;271,00;Confirmée
+07/11/2026;15:00;;1DNH;"MSR – JOO";Rabat;"SALLE AL MAMOUNE";Commissaire;"ELM MASSOUDI ABDERRAZZAK";Rabat;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+07/11/2026;16:00;;1DND;"CAK – CFB";Khénifra;"SALLE OMNISPORTS";Arbitre;"Khaled Ilias";"Beni Mellal";272;500,00;0,00;908,00;454,00;454,00;Confirmée
+07/11/2026;16:00;;1DND;"CAK – CFB";Khénifra;"SALLE OMNISPORTS";"1er aide arbitre";"Fahim Said";"Beni Mellal";272;500,00;0,00;908,00;454,00;454,00;Confirmée
+07/11/2026;16:00;;1DND;"CAK – CFB";Khénifra;"SALLE OMNISPORTS";Commissaire;"RAISS Mhamed";"Beni Mellal";272;500,00;0,00;908,00;454,00;454,00;Confirmée
+07/11/2026;16:00;;DEXD;"IRT – CSYG";Tanger;"SALLE ZIATEN";Arbitre;"Oucheikh Nabil";Tanger;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+07/11/2026;16:00;;DEXD;"IRT – CSYG";Tanger;"SALLE ZIATEN";"1er aide arbitre";"Tamditi Ihab";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+07/11/2026;16:00;;DEXD;"IRT – CSYG";Tanger;"SALLE ZIATEN";Commissaire;"TAMDITI ABDESELAM";Chefchaouen;250;600,00;300,00;1275,00;787,50;487,50;Confirmée
+07/11/2026;17:00;;1DNH;"COJ – RCA";Rabat;"SALLE IBN ROCHD";Arbitre;"Bakkioui oufrassi Chaouki";Tanger;520;500,00;0,00;1280,00;640,00;640,00;Confirmée
+07/11/2026;17:00;;1DNH;"COJ – RCA";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"YASSIR ELACHHAB";Tanger;520;500,00;0,00;1280,00;640,00;640,00;Confirmée
+07/11/2026;17:00;;1DNH;"COJ – RCA";Rabat;"SALLE IBN ROCHD";Commissaire;"ziyad mohammed";Kénitra;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+07/11/2026;17:00;;1DNH;"AWIS – WSC";"Tit Mellil";"SALLE COUVERTE TIT MELLIL";Arbitre;"Addi Imad";Casablanca;26;500,00;0,00;539,00;269,50;269,50;Confirmée
+07/11/2026;17:00;;1DNH;"AWIS – WSC";"Tit Mellil";"SALLE COUVERTE TIT MELLIL";"1er aide arbitre";"Drissi Mohammed";Rabat;232;500,00;0,00;848,00;424,00;424,00;Confirmée
+07/11/2026;17:00;;1DNH;"AWIS – WSC";"Tit Mellil";"SALLE COUVERTE TIT MELLIL";Commissaire;"Hatim Mohamed";Casablanca;26;500,00;0,00;539,00;269,50;269,50;Confirmée
+07/11/2026;17:00;;1DNH;"KAC – USDM";Kénitra;"SALLE HAUT";Arbitre;"Oueld chaib Mohamed yassine";Larache;260;500,00;0,00;890,00;445,00;445,00;Confirmée
+07/11/2026;17:00;;1DNH;"KAC – USDM";Kénitra;"SALLE HAUT";"1er aide arbitre";"EL HAOULANI mohamed";Larache;260;500,00;0,00;890,00;445,00;445,00;Confirmée
+07/11/2026;17:00;;1DNH;"KAC – USDM";Kénitra;"SALLE HAUT";Commissaire;"Benchrif Benaissa";Rabat;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+08/11/2026;12:00;;1DNH;"FAS – ACB";Fès;"SALLE EL ADARISSA";Arbitre;"Malki Moulay Hafid";Errachidia;692;500,00;0,00;1538,00;769,00;769,00;Confirmée
+08/11/2026;12:00;;1DNH;"FAS – ACB";Fès;"SALLE EL ADARISSA";"1er aide arbitre";"Menny Samir";Errachidia;692;500,00;0,00;1538,00;769,00;769,00;Confirmée
+08/11/2026;12:00;;1DNH;"FAS – ACB";Fès;"SALLE EL ADARISSA";Commissaire;"Khalid Yousfi";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;13:00;;1DND;"USTaza – IRAN";Taza;"SALLE TAZA HAUT";Arbitre;"Trabakha mounir";Taza;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;13:00;;1DND;"USTaza – IRAN";Taza;"SALLE TAZA HAUT";"1er aide arbitre";"KADDOURI NABIL";Taza;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;13:00;;1DND;"USTaza – IRAN";Taza;"SALLE TAZA HAUT";Commissaire;"Badi Ahmed";"Al Hoceima";340;500,00;0,00;1010,00;505,00;505,00;Confirmée
+08/11/2026;15:00;;1DND;"MAS – AJBB";Fès;"SALLE MAGHREB EL FASSI";Arbitre;"El kaf Hicham";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;15:00;;1DND;"MAS – AJBB";Fès;"SALLE MAGHREB EL FASSI";"1er aide arbitre";"ouhmid Mohamed";Meknès;146;500,00;0,00;719,00;359,50;359,50;Confirmée
+08/11/2026;15:00;;1DND;"CPAM – USF";Midelt;"SALLE OMNISPORTS";Arbitre;"Salimi Jamal";Arfoud;410;500,00;0,00;1115,00;557,50;557,50;Confirmée
+08/11/2026;15:00;;1DND;"CPAM – USF";Midelt;"SALLE OMNISPORTS";"1er aide arbitre";"Zerkouni Hamza";Fès;428;500,00;0,00;1142,00;571,00;571,00;Confirmée
+08/11/2026;15:00;;1DND;"CPAM – USF";Midelt;"SALLE OMNISPORTS";Commissaire;"Lamrani Moulay cherif";Errachidia;296;500,00;0,00;944,00;472,00;472,00;Confirmée
+08/11/2026;15:00;;1DND;"ACMBB – ASLL";Mohammedia;"SALLE IBN KHALDOUNE";Arbitre;"Hatim Khalid";Casablanca;62;500,00;0,00;593,00;296,50;296,50;Confirmée
+08/11/2026;15:00;;1DND;"ACMBB – ASLL";Mohammedia;"SALLE IBN KHALDOUNE";"1er aide arbitre";"Bakkar Mohsin";Casablanca;62;500,00;0,00;593,00;296,50;296,50;Confirmée
+08/11/2026;15:00;;1DND;"ACMBB – ASLL";Mohammedia;"SALLE IBN KHALDOUNE";Commissaire;"Zouina Abdellah";Casablanca;62;500,00;0,00;593,00;296,50;296,50;Confirmée
+08/11/2026;15:00;;1DND;"OCS – COJ";Safi;"SALLE CARTING";Arbitre;"Rawdi Haitam";Essaouira;268;500,00;0,00;902,00;451,00;451,00;Confirmée
+08/11/2026;15:00;;1DND;"OCS – COJ";Safi;"SALLE CARTING";"1er aide arbitre";"Karouani Ahmed";Safi;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;15:00;;1DND;"OCS – COJ";Safi;"SALLE CARTING";Commissaire;"BEZZARI Mustapha";Youssoufia;184;500,00;0,00;776,00;388,00;388,00;Confirmée
+08/11/2026;15:00;;1DND;"ACSMM – OCY";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";Arbitre;"Ettaousy Jaouad";Essaouira;350;500,00;0,00;1025,00;512,50;512,50;Confirmée
+08/11/2026;15:00;;1DND;"ACSMM – OCY";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";"1er aide arbitre";"Chrif Bouchra";"Ben Guerir";152;500,00;0,00;728,00;364,00;364,00;Confirmée
+08/11/2026;15:00;;1DND;"ACSMM – OCY";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";Commissaire;"TAHIRI ALAOUI Moulay hicham";Marrakech;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;15:00;;1DND;"RCOZ – CSE-BB";"Oued Zem";"SALLE MOULAY EL HASSAN";Arbitre;"Khaled Ilias";"Beni Mellal";0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;15:00;;1DND;"RCOZ – CSE-BB";"Oued Zem";"SALLE MOULAY EL HASSAN";"1er aide arbitre";"Mtilk Ayoub";Demnate;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;15:00;;1DND;"RCOZ – CSE-BB";"Oued Zem";"SALLE MOULAY EL HASSAN";Commissaire;"Hatim Mohamed";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;15:00;;1DND;"TAS – WSC";Casablanca;"SALLE COUVERTE AL KOUDIA";Arbitre;"LAHRIR Hicham";Rabat;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+08/11/2026;15:00;;1DND;"TAS – WSC";Casablanca;"SALLE COUVERTE AL KOUDIA";"1er aide arbitre";"MOUNNA JALAL";"El jadida";244;500,00;0,00;866,00;433,00;433,00;Confirmée
+08/11/2026;15:00;;1DND;"TAS – WSC";Casablanca;"SALLE COUVERTE AL KOUDIA";Commissaire;"Abdennbi Misbah";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;15:00;;DEXD;"AS FAR – MAT";Salé;"SALLE CENTRE SPORTIF DES FAR";Arbitre;"MERZOUK Mohamed salim";Casablanca;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+08/11/2026;15:00;;DEXD;"AS FAR – MAT";Salé;"SALLE CENTRE SPORTIF DES FAR";"1er aide arbitre";"fellah moad";Casablanca;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+08/11/2026;15:00;;DEXD;"AS FAR – MAT";Salé;"SALLE CENTRE SPORTIF DES FAR";Commissaire;"AMELLAL KHALID";Kénitra;102;600,00;300,00;1053,00;676,50;376,50;Confirmée
+08/11/2026;15:00;;DEXD;"FUS – KACM";Rabat;"SALLE IBN ROCHD";Arbitre;"BELHAJ ABDELLATIF";Rabat;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+08/11/2026;15:00;;DEXD;"FUS – KACM";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"Ellouizi Ismail";Kénitra;114;600,00;300,00;1071,00;685,50;385,50;Confirmée
+08/11/2026;15:00;;DEXD;"FUS – KACM";Rabat;"SALLE IBN ROCHD";Commissaire;"MOSTAFA Khantour";Casablanca;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+08/11/2026;15:00;;1DNH;"F2S – ASLL";Salé;"SALLE HAY ESSALAM";Arbitre;"Midoul Karim";Tanger;492;500,00;0,00;1238,00;619,00;619,00;Confirmée
+08/11/2026;15:00;;1DNH;"F2S – ASLL";Salé;"SALLE HAY ESSALAM";"1er aide arbitre";"BOUZIANE AZIZ";Salé;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;15:00;;1DNH;"F2S – ASLL";Salé;"SALLE HAY ESSALAM";Commissaire;"Rouka Mohamed";Kénitra;102;500,00;0,00;653,00;326,50;326,50;Confirmée
+08/11/2026;16:00;;1DNH;"CRN – ASA";Nador;"SALLE MOULAY EL HASSAN";Arbitre;"KARROUCHI Mounir";Oujda;296;500,00;0,00;944,00;472,00;472,00;Confirmée
+08/11/2026;16:00;;1DNH;"CRN – ASA";Nador;"SALLE MOULAY EL HASSAN";"1er aide arbitre";"Laafoui Salah eddine";Oujda;296;500,00;0,00;944,00;472,00;472,00;Confirmée
+08/11/2026;16:00;;1DNH;"CRN – ASA";Nador;"SALLE MOULAY EL HASSAN";Commissaire;"ZEMANI SAMIR";Nador;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;16:00;;1DNH;"HUSA – ASCEBB";Agadir;"SALLE ZERKTOUNI";Arbitre;"Tizi Brahim";Agadir;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;16:00;;1DNH;"HUSA – ASCEBB";Agadir;"SALLE ZERKTOUNI";"1er aide arbitre";"Taki Reda";"Oulad Teima";102;500,00;0,00;653,00;326,50;326,50;Confirmée
+08/11/2026;16:00;;1DNH;"HUSA – ASCEBB";Agadir;"SALLE ZERKTOUNI";Commissaire;"TOUISSI HASSAN";Tiznit;210;500,00;0,00;815,00;407,50;407,50;Confirmée
+08/11/2026;16:00;;DEXH;"MTB – WAC";Tanger;"SALLE ZIATEN";Arbitre;"Fouad Elbahja";Salé;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+08/11/2026;16:00;;DEXH;"MTB – WAC";Tanger;"SALLE ZIATEN";"1er aide arbitre";"Mourad Moulni";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+08/11/2026;16:00;;DEXH;"MTB – WAC";Tanger;"SALLE ZIATEN";"2ème aide arbitre";"ELMAILOUDI MOUNSIF";Tanger;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+08/11/2026;16:00;;DEXH;"MTB – WAC";Tanger;"SALLE ZIATEN";Commissaire;"hammou Mohammed";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+08/11/2026;16:00;;DEXD;"ASG – ASC";Berrechid;"SALLE MOULAY RACHID";Arbitre;"EL ASSAL Ahmed";"El jadida";324;600,00;300,00;1386,00;843,00;543,00;Confirmée
+08/11/2026;16:00;;DEXD;"ASG – ASC";Berrechid;"SALLE MOULAY RACHID";"1er aide arbitre";"Chadil Bachir";Casablanca;80;600,00;300,00;1020,00;660,00;360,00;Confirmée
+08/11/2026;16:00;;DEXD;"ASG – ASC";Berrechid;"SALLE MOULAY RACHID";Commissaire;"LAHRACH BOUCHaib";Casablanca;80;600,00;300,00;1020,00;660,00;360,00;Confirmée
+08/11/2026;17:00;;1DND;"WSS – AMBT";Fès;"SALLE MOHAMED EL FASSI";Arbitre;"TAZI YOUSSEF";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;17:00;;1DND;"WSS – AMBT";Fès;"SALLE MOHAMED EL FASSI";"1er aide arbitre";"Temtam Hicham";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+08/11/2026;17:00;;1DND;"WSS – AMBT";Fès;"SALLE MOHAMED EL FASSI";Commissaire;"EL OUAFI ABDELAZIZI";Casablanca;626;500,00;0,00;1439,00;719,50;719,50;Confirmée
+08/11/2026;17:00;;DEXD;"JOO – MTB";Rabat;"SALLE IBN ROCHD";Arbitre;"Khabous Youssef";Kénitra;114;600,00;300,00;1071,00;685,50;385,50;Confirmée
+08/11/2026;17:00;;DEXD;"JOO – MTB";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"Elouaggadi Fatima";Salé;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+08/11/2026;17:00;;DEXD;"JOO – MTB";Rabat;"SALLE IBN ROCHD";Commissaire;"mdarhri alaoui driss";Kénitra;114;600,00;300,00;1071,00;685,50;385,50;Confirmée
+08/11/2026;17:00;;DEXH;"AS FAR – MAS";Salé;"SALLE CENTRE SPORTIF DES FAR";Arbitre;"Saoud faical";Agadir;1122;600,00;300,00;2583,00;1441,50;1141,50;Confirmée
+08/11/2026;17:00;;DEXH;"AS FAR – MAS";Salé;"SALLE CENTRE SPORTIF DES FAR";"1er aide arbitre";"Aitaziza Abdellatif";Salé;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+08/11/2026;17:00;;DEXH;"AS FAR – MAS";Salé;"SALLE CENTRE SPORTIF DES FAR";"2ème aide arbitre";"EL FALLAH Fatima ez-zahra";"El jadida";390;600,00;300,00;1485,00;892,50;592,50;Confirmée
+08/11/2026;17:00;;DEXH;"AS FAR – MAS";Salé;"SALLE CENTRE SPORTIF DES FAR";Commissaire;"MASSAOUDI CHAOUKI";Meknès;306;600,00;300,00;1359,00;829,50;529,50;Confirmée
+08/11/2026;18:00;;1DND;"AJSS – ASE";Settat;"SALLE OMNISPORTS";Arbitre;"NASRADDINE OTHMAN";Nouaceur;210;500,00;0,00;815,00;407,50;407,50;Confirmée
+08/11/2026;18:00;;1DND;"AJSS – ASE";Settat;"SALLE OMNISPORTS";"1er aide arbitre";"hadoui mourad";Berrechid;220;500,00;0,00;830,00;415,00;415,00;Confirmée
+08/11/2026;18:00;;1DND;"AJSS – ASE";Settat;"SALLE OMNISPORTS";Commissaire;"UALD LAMKADDAM MIMOUN";Casablanca;140;500,00;0,00;710,00;355,00;355,00;Confirmée
+09/11/2026;18:00;;DEXH;"KACM – RSB";Marrakech;"SALLE ZERKTOUNI";Arbitre;"SIDKI MOHAMED";Nouaceur;566;600,00;300,00;1749,00;1024,50;724,50;Confirmée
+09/11/2026;18:00;;DEXH;"KACM – RSB";Marrakech;"SALLE ZERKTOUNI";"1er aide arbitre";"Bennouna Hicham";Nouaceur;566;600,00;300,00;1749,00;1024,50;724,50;Confirmée
+09/11/2026;18:00;;DEXH;"KACM – RSB";Marrakech;"SALLE ZERKTOUNI";"2ème aide arbitre";"elhif soufiane";Agadir;538;600,00;300,00;1707,00;1003,50;703,50;Confirmée
+09/11/2026;18:00;;DEXH;"KACM – RSB";Marrakech;"SALLE ZERKTOUNI";Commissaire;"CHEKRI RACHID";Marrakech;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+09/11/2026;19:00;;DEXH;"ASS – ASE";Salé;"SALLE BOUAZZAOUI";Arbitre;"radouane Hatim";Fès;414;600,00;300,00;1521,00;910,50;610,50;Confirmée
+09/11/2026;19:00;;DEXH;"ASS – ASE";Salé;"SALLE BOUAZZAOUI";"1er aide arbitre";"BERRAD OUSSAMA";Rabat;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+09/11/2026;19:00;;DEXH;"ASS – ASE";Salé;"SALLE BOUAZZAOUI";"2ème aide arbitre";"Fanidi Hamza";Casablanca;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+09/11/2026;19:00;;DEXH;"ASS – ASE";Salé;"SALLE BOUAZZAOUI";Commissaire;"CHLIF ABDELILAH";Casablanca;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+11/11/2026;20:00;;1DNH;"SCCMBB – RSS";Mohammedia;"SALLE IBN KHALDOUN";Arbitre;"OUAGAGUE MOHAMMED";Berrechid;122;500,00;0,00;683,00;341,50;341,50;Confirmée
+11/11/2026;20:00;;1DNH;"SCCMBB – RSS";Mohammedia;"SALLE IBN KHALDOUN";"1er aide arbitre";"El Kassiri Youssef";"El jadida";254;500,00;0,00;881,00;440,50;440,50;Confirmée
+11/11/2026;20:00;;1DNH;"SCCMBB – RSS";Mohammedia;"SALLE IBN KHALDOUN";Commissaire;"Atef Fatima";Casablanca;62;500,00;0,00;593,00;296,50;296,50;Confirmée
+11/11/2026;20:00;;1DNH;"CMC – RDS";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"Salek Khalid";Rabat;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+11/11/2026;20:00;;1DNH;"CMC – RDS";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"Mohammed oubrahim Badr";Salé;212;500,00;0,00;818,00;409,00;409,00;Confirmée
+11/11/2026;20:00;;1DNH;"CMC – RDS";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"UALD LAMKADDAM MIMOUN";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+13/11/2026;18:00;;DEXH;"MAS – CODM";Fès;"SALLE 11 JANVIER";Arbitre;"Lyazili Karim";Rabat;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+13/11/2026;18:00;;DEXH;"MAS – CODM";Fès;"SALLE 11 JANVIER";"1er aide arbitre";"Elberkoussi Hassan";Rabat;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+13/11/2026;18:00;;DEXH;"MAS – CODM";Fès;"SALLE 11 JANVIER";"2ème aide arbitre";"Mourad Moulni";Rabat;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+13/11/2026;18:00;;DEXH;"MAS – CODM";Fès;"SALLE 11 JANVIER";Commissaire;"mdarhri alaoui driss";Kénitra;422;600,00;300,00;1533,00;916,50;616,50;Confirmée
+14/11/2026;15:00;;1DNH;"CPAM – CRN";Midelt;"SALLE OMNISPORTS";Arbitre;"Temtam Hicham";Fès;428;500,00;0,00;1142,00;571,00;571,00;Confirmée
+14/11/2026;15:00;;1DNH;"CPAM – CRN";Midelt;"SALLE OMNISPORTS";"1er aide arbitre";"ouhmid Mohamed";Meknès;398;500,00;0,00;1097,00;548,50;548,50;Confirmée
+14/11/2026;15:00;;1DNH;"CPAM – CRN";Midelt;"SALLE OMNISPORTS";Commissaire;"ABIDI Lahcen";Errachidia;296;500,00;0,00;944,00;472,00;472,00;Confirmée
+14/11/2026;15:00;;1DNH;"ACB – ASA";Berkane;"SALLE MOULAY EL HASSAN";Arbitre;"KARROUCHI Mounir";Oujda;138;500,00;0,00;707,00;353,50;353,50;Confirmée
+14/11/2026;15:00;;1DNH;"ACB – ASA";Berkane;"SALLE MOULAY EL HASSAN";"1er aide arbitre";"Laafoui Salah eddine";Oujda;138;500,00;0,00;707,00;353,50;353,50;Confirmée
+14/11/2026;15:00;;1DNH;"ACB – ASA";Berkane;"SALLE MOULAY EL HASSAN";Commissaire;"Alidrissi Mustapha";Nador;172;500,00;0,00;758,00;379,00;379,00;Confirmée
+14/11/2026;15:00;;1DNH;"ASLL – MSR";Larache;"SALLE MAGHREB EL JADID";Arbitre;"Hamama Ahmed";Salé;362;500,00;0,00;1043,00;521,50;521,50;Confirmée
+14/11/2026;15:00;;1DNH;"ASLL – MSR";Larache;"SALLE MAGHREB EL JADID";"1er aide arbitre";"taik mohamMed";Kénitra;260;500,00;0,00;890,00;445,00;445,00;Confirmée
+14/11/2026;15:00;;1DNH;"ASLL – MSR";Larache;"SALLE MAGHREB EL JADID";Commissaire;"ziyad mohammed";Kénitra;260;500,00;0,00;890,00;445,00;445,00;Confirmée
+14/11/2026;17:00;;1DNH;"WSC – RCA";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"Aitaziza Abdellatif";Salé;212;500,00;0,00;818,00;409,00;409,00;Confirmée
+14/11/2026;17:00;;1DNH;"WSC – RCA";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"Fanidi Hamza";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+14/11/2026;17:00;;1DNH;"WSC – RCA";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"raiss abdelaziz";"El jadida";244;500,00;0,00;866,00;433,00;433,00;Confirmée
+14/11/2026;17:00;;1DNH;"ACSMM – OCY";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";Arbitre;"Bendaoud Yassine";Marrakech;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+14/11/2026;17:00;;1DNH;"ACSMM – OCY";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";"1er aide arbitre";"AIT khouya Ali ABDESSAMAD";Marrakech;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+14/11/2026;17:00;;1DNH;"ACSMM – OCY";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";Commissaire;"TAHIRI ALAOUI Moulay hicham";Marrakech;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+14/11/2026;17:00;;1DNH;"AMBT – KAC";Mdiq;"SALLE LALLA KHADIJA";Arbitre;"Bakkioui oufrassi Chaouki";Tanger;160;500,00;0,00;740,00;370,00;370,00;Confirmée
+14/11/2026;17:00;;1DNH;"AMBT – KAC";Mdiq;"SALLE LALLA KHADIJA";"1er aide arbitre";"YASSIR ELACHHAB";Tanger;160;500,00;0,00;740,00;370,00;370,00;Confirmée
+14/11/2026;17:00;;1DNH;"AMBT – KAC";Mdiq;"SALLE LALLA KHADIJA";Commissaire;"TAMDITI ABDESELAM";Chefchaouen;156;500,00;0,00;734,00;367,00;367,00;Confirmée
+14/11/2026;18:00;;DEXH;"MTB – ASC";Tanger;"SALLE ZIATEN";Arbitre;"BELHAJ ABDELLATIF";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+14/11/2026;18:00;;DEXH;"MTB – ASC";Tanger;"SALLE ZIATEN";"1er aide arbitre";"TAZI YOUSSEF";Fès;584;600,00;300,00;1776,00;1038,00;738,00;Confirmée
+14/11/2026;18:00;;DEXH;"MTB – ASC";Tanger;"SALLE ZIATEN";"2ème aide arbitre";"Benmoussa Mourad";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+14/11/2026;18:00;;DEXH;"MTB – ASC";Tanger;"SALLE ZIATEN";Commissaire;"Boussetta chahinaz";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+14/11/2026;19:00;;1DNH;"HUSA – CSBA";Agadir;"SALLE ZERKTOUNI";Arbitre;"Tizi Brahim";Agadir;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+14/11/2026;19:00;;1DNH;"HUSA – CSBA";Agadir;"SALLE ZERKTOUNI";"1er aide arbitre";"elhif soufiane";Agadir;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+14/11/2026;19:00;;1DNH;"HUSA – CSBA";Agadir;"SALLE ZERKTOUNI";Commissaire;"TOUISSI HASSAN";Tiznit;210;500,00;0,00;815,00;407,50;407,50;Confirmée
+14/11/2026;20:00;;1DNH;"RDS – SCCMBB";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"Salek Khalid";Rabat;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+14/11/2026;20:00;;1DNH;"RDS – SCCMBB";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"Drissi Mohammed";Rabat;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+14/11/2026;20:00;;1DNH;"RDS – SCCMBB";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"EL OUAFI ABDELAZIZI";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;13:00;;1DND;"WAC – CAK";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"Hatim Khalid";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;13:00;;1DND;"WAC – CAK";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"OUSKIOU JAOUAD";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;13:00;;1DND;"WAC – CAK";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"Abdennbi Misbah";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;13:00;;DEXH;"RSB – ASS";Berkane;"SALLE MOULAY EL HASSAN";Arbitre;"Fouad Elbahja";Salé;1060;600,00;300,00;2490,00;1395,00;1095,00;Confirmée
+15/11/2026;13:00;;DEXH;"RSB – ASS";Berkane;"SALLE MOULAY EL HASSAN";"1er aide arbitre";"BERRAD OUSSAMA";Rabat;1074;600,00;300,00;2511,00;1405,50;1105,50;Confirmée
+15/11/2026;13:00;;DEXH;"RSB – ASS";Berkane;"SALLE MOULAY EL HASSAN";"2ème aide arbitre";"Addi Imad";Casablanca;1252;600,00;300,00;2778,00;1539,00;1239,00;Confirmée
+15/11/2026;13:00;;DEXH;"RSB – ASS";Berkane;"SALLE MOULAY EL HASSAN";Commissaire;"GAOUAR Mostafa";Oujda;138;600,00;300,00;1107,00;703,50;403,50;Confirmée
+15/11/2026;15:00;;1DND;"CPAM – USTaza";Midelt;"SALLE OMNISPORTS";Arbitre;"ZOUBAIR NOUR-DINE";Tinjdad;450;500,00;0,00;1175,00;587,50;587,50;Confirmée
+15/11/2026;15:00;;1DND;"CPAM – USTaza";Midelt;"SALLE OMNISPORTS";"1er aide arbitre";"Chaddad Soufiane";Errachidia;296;500,00;0,00;944,00;472,00;472,00;Confirmée
+15/11/2026;15:00;;1DND;"AJBB – IRAN";Jrada;"SALLE OMNISPORTS";Arbitre;"Elhayani Salah eddine";Oujda;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;15:00;;1DND;"AJBB – IRAN";Jrada;"SALLE OMNISPORTS";"1er aide arbitre";"EL YAZIDI MOURAD";Nador;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;15:00;;1DND;"AJBB – IRAN";Jrada;"SALLE OMNISPORTS";Commissaire;"ZEMANI SAMIR";Nador;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;15:00;;1DND;"USF – MAS";Fès;"SALLE 11 JANVIER";Arbitre;"LAHRIR Hicham";Rabat;432;500,00;0,00;1148,00;574,00;574,00;Confirmée
+15/11/2026;15:00;;1DND;"USF – MAS";Fès;"SALLE 11 JANVIER";"1er aide arbitre";"Costo Youssef";Rabat;432;500,00;0,00;1148,00;574,00;574,00;Confirmée
+15/11/2026;15:00;;1DND;"USF – MAS";Fès;"SALLE 11 JANVIER";Commissaire;"Khalid Yousfi";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;15:00;;1DND;"WSS – ACMBB";Sefrou;"SALLE OMNISPORTS";Arbitre;"Zerkouni Hamza";Fès;70;500,00;0,00;605,00;302,50;302,50;Confirmée
+15/11/2026;15:00;;1DND;"WSS – ACMBB";Sefrou;"SALLE OMNISPORTS";"1er aide arbitre";"El kaf Hicham";Fès;70;500,00;0,00;605,00;302,50;302,50;Confirmée
+15/11/2026;15:00;;1DND;"IRL – ASLL";Larache;"SALLE EL MAGHRIB EL JADID";Arbitre;"Elouaggadi Fatima";Salé;362;500,00;0,00;1043,00;521,50;521,50;Confirmée
+15/11/2026;15:00;;1DND;"IRL – ASLL";Larache;"SALLE EL MAGHRIB EL JADID";"1er aide arbitre";"Azzazi Iqbal";Salé;362;500,00;0,00;1043,00;521,50;521,50;Confirmée
+15/11/2026;15:00;;1DND;"IRL – ASLL";Larache;"SALLE EL MAGHRIB EL JADID";Commissaire;"BAHADI SAID";Kénitra;260;500,00;0,00;890,00;445,00;445,00;Confirmée
+15/11/2026;15:00;;1DNH;"ASCEBB – OCK";Smara;"SALLE OMNISPORTS";Arbitre;"Laroussi Mohammed";Smara;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;15:00;;1DNH;"ASCEBB – OCK";Smara;"SALLE OMNISPORTS";"1er aide arbitre";"naoui fouad";Guelmim;714;500,00;0,00;1571,00;785,50;785,50;Confirmée
+15/11/2026;15:00;;1DNH;"ASCEBB – OCK";Smara;"SALLE OMNISPORTS";Commissaire;"el alaoui anass";Tantan;456;500,00;0,00;1184,00;592,00;592,00;Confirmée
+15/11/2026;15:00;;1DND;"AMBT – KAC";Mdiq;"SALLE LALLA KHADIJA";Arbitre;"Tamditi Ihab";Tétouan;26;500,00;0,00;539,00;269,50;269,50;Confirmée
+15/11/2026;15:00;;1DND;"AMBT – KAC";Mdiq;"SALLE LALLA KHADIJA";"1er aide arbitre";"Daoudi Abdelali";Tanger;160;500,00;0,00;740,00;370,00;370,00;Confirmée
+15/11/2026;15:00;;1DND;"AMBT – KAC";Mdiq;"SALLE LALLA KHADIJA";Commissaire;"El-Badaoui amine";Tétouan;26;500,00;0,00;539,00;269,50;269,50;Confirmée
+15/11/2026;15:00;;1DND;"AJSS – OCS";Settat;"SALLE OMNISPORTS";Arbitre;"NASRADDINE OTHMAN";Nouaceur;210;500,00;0,00;815,00;407,50;407,50;Confirmée
+15/11/2026;15:00;;1DND;"AJSS – OCS";Settat;"SALLE OMNISPORTS";"1er aide arbitre";"Khadfy Mourad";Casablanca;140;500,00;0,00;710,00;355,00;355,00;Confirmée
+15/11/2026;15:00;;1DND;"OCY – COJ";Youssoufia;"COMPLEXE SPORTIF DAKHLA";Arbitre;"Ettari Noureddine";Essaouira;386;500,00;0,00;1079,00;539,50;539,50;Confirmée
+15/11/2026;15:00;;1DND;"OCY – COJ";Youssoufia;"COMPLEXE SPORTIF DAKHLA";"1er aide arbitre";"Chrif Bouchra";"Ben Guerir";130;500,00;0,00;695,00;347,50;347,50;Confirmée
+15/11/2026;15:00;;1DND;"OCY – COJ";Youssoufia;"COMPLEXE SPORTIF DAKHLA";Commissaire;"BEZZARI Mustapha";Youssoufia;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;15:00;;1DND;"ASE – ACSMM";Essaouira;"SALLE OMNISPORTS";Arbitre;"Karouani Ahmed";Safi;268;500,00;0,00;902,00;451,00;451,00;Confirmée
+15/11/2026;15:00;;1DND;"ASE – ACSMM";Essaouira;"SALLE OMNISPORTS";"1er aide arbitre";"Ettaousy Jaouad";Essaouira;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;15:00;;1DND;"ASE – ACSMM";Essaouira;"SALLE OMNISPORTS";Commissaire;"Mabrouk Aziz";Essaouira;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;15:00;;1DND;"CSE-BB – CFB";Casablanca;"SALLE CSE-BB";Arbitre;"Chadil Bachir";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;15:00;;1DND;"CSE-BB – CFB";Casablanca;"SALLE CSE-BB";"1er aide arbitre";"hadoui mourad";Berrechid;80;500,00;0,00;620,00;310,00;310,00;Confirmée
+15/11/2026;15:00;;1DND;"CSE-BB – CFB";Casablanca;"SALLE CSE-BB";Commissaire;"Abdelkrim Garjmi";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;15:00;;DEXD;"CSYG – CODM";"Sidi Slimane";"SALLE OMNISPORTS";Arbitre;"Khabous Youssef";Kénitra;238;600,00;300,00;1257,00;778,50;478,50;Confirmée
+15/11/2026;15:00;;DEXD;"CSYG – CODM";"Sidi Slimane";"SALLE OMNISPORTS";"1er aide arbitre";"Mekkaoui alaoui Kamal";Salé;220;600,00;300,00;1230,00;765,00;465,00;Confirmée
+15/11/2026;15:00;;DEXD;"CSYG – CODM";"Sidi Slimane";"SALLE OMNISPORTS";Commissaire;"Rouka Mohamed";Kénitra;238;600,00;300,00;1257,00;778,50;478,50;Confirmée
+15/11/2026;15:00;;1DNH;"JOO – USDM";Rabat;"SALLE IBN ROCHD";Arbitre;"Ellouizi Ismail";Kénitra;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+15/11/2026;15:00;;1DNH;"JOO – USDM";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"OUAGAGUE MOHAMMED";Berrechid;250;500,00;0,00;875,00;437,50;437,50;Confirmée
+15/11/2026;15:00;;1DNH;"JOO – USDM";Rabat;"SALLE IBN ROCHD";Commissaire;"dadda lahcen";Bouznika;312;500,00;0,00;968,00;484,00;484,00;Confirmée
+15/11/2026;16:00;;DEXD;"MTB – ASG";Tanger;"SALLE ZIATEN";Arbitre;"HACHAMI zakariya";Meknès;550;600,00;300,00;1725,00;1012,50;712,50;Confirmée
+15/11/2026;16:00;;DEXD;"MTB – ASG";Tanger;"SALLE ZIATEN";"1er aide arbitre";"BOUZIANE AZIZ";Salé;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+15/11/2026;16:00;;DEXD;"MTB – ASG";Tanger;"SALLE ZIATEN";Commissaire;"hammou Mohammed";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+15/11/2026;17:00;;1DNH;"CMC – COJ";Casablanca;"SALLE KOUDIA";Arbitre;"Khaled Ilias";"Beni Mellal";432;500,00;0,00;1148,00;574,00;574,00;Confirmée
+15/11/2026;17:00;;1DNH;"CMC – COJ";Casablanca;"SALLE KOUDIA";"1er aide arbitre";"Mohammed oubrahim Badr";Salé;212;500,00;0,00;818,00;409,00;409,00;Confirmée
+15/11/2026;17:00;;1DNH;"CMC – COJ";Casablanca;"SALLE KOUDIA";Commissaire;"LAHRACH BOUCHaib";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;17:00;;1DNH;"RSS – AWIS";Settat;"SALLE OMNISPORTS";Arbitre;"MERZOUK Mohamed salim";Casablanca;140;500,00;0,00;710,00;355,00;355,00;Confirmée
+15/11/2026;17:00;;1DNH;"RSS – AWIS";Settat;"SALLE OMNISPORTS";"1er aide arbitre";"fellah moad";Casablanca;140;500,00;0,00;710,00;355,00;355,00;Confirmée
+15/11/2026;17:00;;1DNH;"RSS – AWIS";Settat;"SALLE OMNISPORTS";Commissaire;"UALD LAMKADDAM MIMOUN";Casablanca;140;500,00;0,00;710,00;355,00;355,00;Confirmée
+15/11/2026;17:00;;1DNH;"USER – FAS";Errachidia;"SALLE OMNISPORTS";Arbitre;"KHACHANE OMAR";Tinghir;290;500,00;0,00;935,00;467,50;467,50;Confirmée
+15/11/2026;17:00;;1DNH;"USER – FAS";Errachidia;"SALLE OMNISPORTS";"1er aide arbitre";"Menny Samir";Errachidia;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;17:00;;1DNH;"USER – FAS";Errachidia;"SALLE OMNISPORTS";Commissaire;"Lamrani Moulay cherif";Errachidia;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;17:00;;1DND;"WSC – RCOZ";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"Bakkar Mohsin";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;17:00;;1DND;"WSC – RCOZ";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"naoum abdelaziz";"Sidi Bennour";334;500,00;0,00;1001,00;500,50;500,50;Confirmée
+15/11/2026;17:00;;1DND;"WSC – RCOZ";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"Atef Fatima";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+15/11/2026;17:00;;DEXD;"ASC – AS FAR";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"EL ASSAL Ahmed";"El jadida";244;600,00;300,00;1266,00;783,00;483,00;Confirmée
+15/11/2026;17:00;;DEXD;"ASC – AS FAR";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"BELHAJ Achraf";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+15/11/2026;17:00;;DEXD;"ASC – AS FAR";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"CHLIF ABDELILAH";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+15/11/2026;17:00;;DEXD;"MAT – FUS";Tétouan;"SALLE TAIEB AL BAKKALI";Arbitre;"ELMAILOUDI MOUNSIF";Tanger;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+15/11/2026;17:00;;DEXD;"MAT – FUS";Tétouan;"SALLE TAIEB AL BAKKALI";"1er aide arbitre";"Oueld chaib Mohamed yassine";Larache;252;600,00;300,00;1278,00;789,00;489,00;Confirmée
+15/11/2026;17:00;;DEXD;"MAT – FUS";Tétouan;"SALLE TAIEB AL BAKKALI";Commissaire;"Lahsissene Anas";Tétouan;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+15/11/2026;17:00;;DEXD;"KACM – IRT";Marrakech;"SALLE ZERKTOUNI";Arbitre;"BELAKHDAR MOHAMMED";Essaouira;350;600,00;300,00;1425,00;862,50;562,50;Confirmée
+15/11/2026;17:00;;DEXD;"KACM – IRT";Marrakech;"SALLE ZERKTOUNI";"1er aide arbitre";"Rawdi Haitam";Essaouira;350;600,00;300,00;1425,00;862,50;562,50;Confirmée
+15/11/2026;17:00;;DEXD;"KACM – IRT";Marrakech;"SALLE ZERKTOUNI";Commissaire;"Allali Mustapha";Marrakech;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+16/11/2026;15:00;;DEXH;"ASE – AS FAR";Essaouira;"SALLE OMNISPORTS";Arbitre;"Ben khadra Asmae";Salé;918;600,00;300,00;2277,00;1288,50;988,50;Confirmée
+16/11/2026;15:00;;DEXH;"ASE – AS FAR";Essaouira;"SALLE OMNISPORTS";"1er aide arbitre";"Saoud faical";Agadir;366;600,00;300,00;1449,00;874,50;574,50;Confirmée
+16/11/2026;15:00;;DEXH;"ASE – AS FAR";Essaouira;"SALLE OMNISPORTS";"2ème aide arbitre";"SIDKI MOHAMED";Nouaceur;790;600,00;300,00;2085,00;1192,50;892,50;Confirmée
+16/11/2026;15:00;;DEXH;"ASE – AS FAR";Essaouira;"SALLE OMNISPORTS";Commissaire;"echchelh redouane";Agadir;366;600,00;300,00;1449,00;874,50;574,50;Confirmée
+16/11/2026;17:00;;DEXH;"FUS – KACM";Rabat;"SALLE IBN YASSINE";Arbitre;"Serghini Amine";Mohammedia;144;600,00;300,00;1116,00;708,00;408,00;Confirmée
+16/11/2026;17:00;;DEXH;"FUS – KACM";Rabat;"SALLE IBN YASSINE";"1er aide arbitre";"EL FALLAH Fatima ez-zahra";"El jadida";398;600,00;300,00;1497,00;898,50;598,50;Confirmée
+16/11/2026;17:00;;DEXH;"FUS – KACM";Rabat;"SALLE IBN YASSINE";"2ème aide arbitre";"Midoul Karim";Tanger;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+16/11/2026;17:00;;DEXH;"FUS – KACM";Rabat;"SALLE IBN YASSINE";Commissaire;"MASSAOUDI CHAOUKI";Meknès;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+16/11/2026;19:00;;DEXH;"WAC – IRT";Casablanca;"SALLE COMPLEXE SPORTIF MED V";Arbitre;"Akaskous Khadija";Essaouira;720;600,00;300,00;1980,00;1140,00;840,00;Confirmée
+16/11/2026;19:00;;DEXH;"WAC – IRT";Casablanca;"SALLE COMPLEXE SPORTIF MED V";"1er aide arbitre";"radouane Hatim";Fès;626;600,00;300,00;1839,00;1069,50;769,50;Confirmée
+16/11/2026;19:00;;DEXH;"WAC – IRT";Casablanca;"SALLE COMPLEXE SPORTIF MED V";"2ème aide arbitre";"Boutarchi Rida";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+16/11/2026;19:00;;DEXH;"WAC – IRT";Casablanca;"SALLE COMPLEXE SPORTIF MED V";Commissaire;"MOSTAFA Khantour";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+18/11/2026;18:00;;DEXH;"ASC – CODM";Meknès;"SALLE AL MASSIRA";Arbitre;"BELAKHDAR MOHAMMED";Essaouira;1222;600,00;300,00;2733,00;1516,50;1216,50;Confirmée
+18/11/2026;18:00;;DEXH;"ASC – CODM";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"Elberkoussi Hassan";Rabat;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+18/11/2026;18:00;;DEXH;"ASC – CODM";Meknès;"SALLE AL MASSIRA";"2ème aide arbitre";"Lyazili Karim";Rabat;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+18/11/2026;18:00;;DEXH;"ASC – CODM";Meknès;"SALLE AL MASSIRA";Commissaire;"BAHADI SAID";Kénitra;324;600,00;300,00;1386,00;843,00;543,00;Confirmée
+20/11/2026;17:00;;1DNH;"CRN – ACB";Nador;"SALLE MOULAY EL HASSAN";Arbitre;"Filali Mouhim Youssef";Fès;660;500,00;0,00;1490,00;745,00;745,00;Confirmée
+20/11/2026;17:00;;1DNH;"CRN – ACB";Nador;"SALLE MOULAY EL HASSAN";"1er aide arbitre";"HACHAMI zakariya";Meknès;756;500,00;0,00;1634,00;817,00;817,00;Confirmée
+20/11/2026;17:00;;1DNH;"CRN – ACB";Nador;"SALLE MOULAY EL HASSAN";Commissaire;"Badi Ahmed";"Al Hoceima";272;500,00;0,00;908,00;454,00;454,00;Confirmée
+20/11/2026;19:00;;DEXH;"ASS – FUS";Salé;"SALLE BOUAZZAOUI";Arbitre;"Bouhabba Zouhir";Mohammedia;150;600,00;300,00;1125,00;712,50;412,50;Confirmée
+20/11/2026;19:00;;DEXH;"ASS – FUS";Salé;"SALLE BOUAZZAOUI";"1er aide arbitre";"Boutarchi Rida";Casablanca;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+20/11/2026;19:00;;DEXH;"ASS – FUS";Salé;"SALLE BOUAZZAOUI";"2ème aide arbitre";"BERRAD OUSSAMA";Rabat;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+20/11/2026;19:00;;DEXH;"ASS – FUS";Salé;"SALLE BOUAZZAOUI";Commissaire;"Zouina Abdellah";Casablanca;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+20/11/2026;20:00;;1DND;"CFB – WSC";Berrechid;"SALLE MOULAY RACHID";Arbitre;"OUSKIOU JAOUAD";Casablanca;80;500,00;0,00;620,00;310,00;310,00;Confirmée
+20/11/2026;20:00;;1DND;"CFB – WSC";Berrechid;"SALLE MOULAY RACHID";"1er aide arbitre";"NASRADDINE OTHMAN";Nouaceur;150;500,00;0,00;725,00;362,50;362,50;Confirmée
+20/11/2026;20:00;;1DND;"CFB – WSC";Berrechid;"SALLE MOULAY RACHID";Commissaire;"EL OUAFI ABDELAZIZI";Casablanca;80;500,00;0,00;620,00;310,00;310,00;Confirmée
+21/11/2026;15:00;;1DNH;"OCK – HUSA";Khouribga;"SALLE AL AMAL";Arbitre;"Khaled Ilias";"Beni Mellal";192;500,00;0,00;788,00;394,00;394,00;Confirmée
+21/11/2026;15:00;;1DNH;"OCK – HUSA";Khouribga;"SALLE AL AMAL";"1er aide arbitre";"Salek Khalid";Rabat;382;500,00;0,00;1073,00;536,50;536,50;Confirmée
+21/11/2026;15:00;;1DNH;"OCK – HUSA";Khouribga;"SALLE AL AMAL";Commissaire;"RAISS Mhamed";"Beni Mellal";192;500,00;0,00;788,00;394,00;394,00;Confirmée
+21/11/2026;15:00;;1DNH;"OCY – ASCEBB";Youssoufia;"COMPLEXE SPORTIF DAKHLA";Arbitre;"Rawdi Haitam";Essaouira;386;500,00;0,00;1079,00;539,50;539,50;Confirmée
+21/11/2026;15:00;;1DNH;"OCY – ASCEBB";Youssoufia;"COMPLEXE SPORTIF DAKHLA";"1er aide arbitre";"Ettari Noureddine";Essaouira;386;500,00;0,00;1079,00;539,50;539,50;Confirmée
+21/11/2026;15:00;;1DNH;"OCY – ASCEBB";Youssoufia;"COMPLEXE SPORTIF DAKHLA";Commissaire;"BEZZARI Mustapha";Youssoufia;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+21/11/2026;15:00;;DEXH;"AS FAR – RSB";Salé;"SALLE CENTRE SPORTIF DES FAR";Arbitre;"SIDKI MOHAMED";Nouaceur;282;600,00;300,00;1323,00;811,50;511,50;Confirmée
+21/11/2026;15:00;;DEXH;"AS FAR – RSB";Salé;"SALLE CENTRE SPORTIF DES FAR";"1er aide arbitre";"Elberkoussi Hassan";Rabat;28;600,00;300,00;942,00;621,00;321,00;Confirmée
+21/11/2026;15:00;;DEXH;"AS FAR – RSB";Salé;"SALLE CENTRE SPORTIF DES FAR";"2ème aide arbitre";"Midoul Karim";Tanger;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+21/11/2026;15:00;;DEXH;"AS FAR – RSB";Salé;"SALLE CENTRE SPORTIF DES FAR";Commissaire;"MASSAOUDI CHAOUKI";Meknès;306;600,00;300,00;1359,00;829,50;529,50;Confirmée
+21/11/2026;16:00;;DEXD;"IRT – MAT";Tanger;"SALLE ZIATEN";Arbitre;"Daoudi Abdelali";Tanger;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+21/11/2026;16:00;;DEXD;"IRT – MAT";Tanger;"SALLE ZIATEN";"1er aide arbitre";"rahban youssef";Tanger;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+21/11/2026;16:00;;DEXD;"IRT – MAT";Tanger;"SALLE ZIATEN";Commissaire;"El-Badaoui amine";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+21/11/2026;17:00;;1DNH;"AWIS – RDS";"Tit Mellil";"SALLE COUVERTE TIT MELLIL";Arbitre;"Benmoussa Mourad";Rabat;232;500,00;0,00;848,00;424,00;424,00;Confirmée
+21/11/2026;17:00;;1DNH;"AWIS – RDS";"Tit Mellil";"SALLE COUVERTE TIT MELLIL";"1er aide arbitre";"EL ASSAL Ahmed";"El jadida";218;500,00;0,00;827,00;413,50;413,50;Confirmée
+21/11/2026;17:00;;1DNH;"AWIS – RDS";"Tit Mellil";"SALLE COUVERTE TIT MELLIL";Commissaire;"UALD LAMKADDAM MIMOUN";Casablanca;26;500,00;0,00;539,00;269,50;269,50;Confirmée
+21/11/2026;17:00;;1DNH;"ASA – USER";"Al Hoceima";"SALLE 3 MARS";Arbitre;"ELMAILOUDI MOUNSIF";Tanger;602;500,00;0,00;1403,00;701,50;701,50;Confirmée
+21/11/2026;17:00;;1DNH;"ASA – USER";"Al Hoceima";"SALLE 3 MARS";"1er aide arbitre";"YASSIR ELACHHAB";Tanger;602;500,00;0,00;1403,00;701,50;701,50;Confirmée
+21/11/2026;17:00;;1DNH;"ASA – USER";"Al Hoceima";"SALLE 3 MARS";Commissaire;"Boumediene Fouad";"Al Hoceima";0;500,00;0,00;500,00;250,00;250,00;Confirmée
+21/11/2026;17:00;;1DNH;"CSBA – ACSMM";Agadir;"SALLE COUVERTE QODS";Arbitre;"bakkas nasser";Agadir;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+21/11/2026;17:00;;1DNH;"CSBA – ACSMM";Agadir;"SALLE COUVERTE QODS";"1er aide arbitre";"Seffane Mohamed";Agadir;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+21/11/2026;17:00;;1DNH;"CSBA – ACSMM";Agadir;"SALLE COUVERTE QODS";Commissaire;"TOUISSI HASSAN";Tiznit;210;500,00;0,00;815,00;407,50;407,50;Confirmée
+21/11/2026;17:00;;1DNH;"KAC – JOO";Kénitra;"SALLE SAKNIA";Arbitre;"radouane Hatim";Fès;422;500,00;0,00;1133,00;566,50;566,50;Confirmée
+21/11/2026;17:00;;1DNH;"KAC – JOO";Kénitra;"SALLE SAKNIA";"1er aide arbitre";"BOUZIANE AZIZ";Salé;102;500,00;0,00;653,00;326,50;326,50;Confirmée
+21/11/2026;17:00;;1DNH;"KAC – JOO";Kénitra;"SALLE SAKNIA";Commissaire;"ELM MASSOUDI ABDERRAZZAK";Rabat;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+21/11/2026;18:00;;1DNH;"RCA – RSS";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"Hamama Ahmed";Salé;212;500,00;0,00;818,00;409,00;409,00;Confirmée
+21/11/2026;18:00;;1DNH;"RCA – RSS";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"Mohammed oubrahim Badr";Salé;212;500,00;0,00;818,00;409,00;409,00;Confirmée
+21/11/2026;18:00;;1DNH;"RCA – RSS";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"Hatim Mohamed";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+21/11/2026;18:00;;DEXH;"IRT – MTB";Tanger;"SALLE ZIATEN";Arbitre;"Bennouna Hicham";Nouaceur;712;600,00;300,00;1968,00;1134,00;834,00;Confirmée
+21/11/2026;18:00;;DEXH;"IRT – MTB";Tanger;"SALLE ZIATEN";"1er aide arbitre";"BELHAJ ABDELLATIF";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+21/11/2026;18:00;;DEXH;"IRT – MTB";Tanger;"SALLE ZIATEN";"2ème aide arbitre";"Aitaziza Abdellatif";Salé;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+21/11/2026;18:00;;DEXH;"IRT – MTB";Tanger;"SALLE ZIATEN";Commissaire;"hammou Mohammed";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+21/11/2026;19:30;;DEXH;"ASC – MAS";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"Fouad Elbahja";Salé;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+21/11/2026;19:30;;DEXH;"ASC – MAS";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"EL FALLAH Fatima ez-zahra";"El jadida";244;600,00;300,00;1266,00;783,00;483,00;Confirmée
+21/11/2026;19:30;;DEXH;"ASC – MAS";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"2ème aide arbitre";"Tizi Brahim";Agadir;930;600,00;300,00;2295,00;1297,50;997,50;Confirmée
+21/11/2026;19:30;;DEXH;"ASC – MAS";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"EL ASSAL Fouad";"El jadida";244;600,00;300,00;1266,00;783,00;483,00;Confirmée
+21/11/2026;20:00;;DEXD;"FUS – ASC";Rabat;"SALLE IBN ROCHD";Arbitre;"Fanidi Hamza";Casablanca;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+21/11/2026;20:00;;DEXD;"FUS – ASC";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"MERZOUK Mohamed salim";Casablanca;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+21/11/2026;20:00;;DEXD;"FUS – ASC";Rabat;"SALLE IBN ROCHD";Commissaire;"mdarhri alaoui driss";Kénitra;114;600,00;300,00;1071,00;685,50;385,50;Confirmée
+22/11/2026;13:00;;1DND;"IRAN – USF";Nador;"SALLE OMNISPORTS";Arbitre;"DERKAOUI MOHAMMED";Oujda;296;500,00;0,00;944,00;472,00;472,00;Confirmée
+22/11/2026;13:00;;1DND;"IRAN – USF";Nador;"SALLE OMNISPORTS";"1er aide arbitre";"EL YAZIDI MOURAD";Nador;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;13:00;;1DND;"IRAN – USF";Nador;"SALLE OMNISPORTS";Commissaire;"Alidrissi Mustapha";Nador;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;13:00;;1DND;"MAS – CPAM";Fès;"SALLE MAGHREB EL FASSI";Arbitre;"ouhmid Mohamed";Meknès;146;500,00;0,00;719,00;359,50;359,50;Confirmée
+22/11/2026;13:00;;1DND;"MAS – CPAM";Fès;"SALLE MAGHREB EL FASSI";"1er aide arbitre";"El kaf Hicham";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;13:00;;1DND;"MAS – CPAM";Fès;"SALLE MAGHREB EL FASSI";Commissaire;"DILMI ECHIKH";Salé;414;500,00;0,00;1121,00;560,50;560,50;Confirmée
+22/11/2026;14:00;;1DND;"ACSMM – AJSS";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";Arbitre;"AIT khouya Ali ABDESSAMAD";Marrakech;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;14:00;;1DND;"ACSMM – AJSS";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";"1er aide arbitre";"Chrif Bouchra";"Ben Guerir";152;500,00;0,00;728,00;364,00;364,00;Confirmée
+22/11/2026;14:00;;1DND;"ACSMM – AJSS";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";Commissaire;"TAHIRI ALAOUI Moulay hicham";Marrakech;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;15:00;;1DNH;"COJ – WSC";Rabat;"SALLE IBN ROCHD";Arbitre;"Bakkioui oufrassi Chaouki";Tanger;520;500,00;0,00;1280,00;640,00;640,00;Confirmée
+22/11/2026;15:00;;1DNH;"COJ – WSC";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"Oueld chaib Mohamed yassine";Larache;350;500,00;0,00;1025,00;512,50;512,50;Confirmée
+22/11/2026;15:00;;1DNH;"COJ – WSC";Rabat;"SALLE IBN ROCHD";Commissaire;"BAHADI SAID";Kénitra;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+22/11/2026;15:00;;1DND;"USTaza – AJBB";Taza;"SALLE TAZA HAUT";Arbitre;"Trabakha mounir";Taza;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;15:00;;1DND;"USTaza – AJBB";Taza;"SALLE TAZA HAUT";"1er aide arbitre";"KADDOURI NABIL";Taza;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;15:00;;1DND;"USTaza – AJBB";Taza;"SALLE TAZA HAUT";Commissaire;"Khalid Yousfi";Fès;258;500,00;0,00;887,00;443,50;443,50;Confirmée
+22/11/2026;15:00;;1DNH;"MAS2 – CPAM";Fès;"SALLE MAGHREB EL FASSI";Arbitre;"Malki Moulay Hafid";Errachidia;692;500,00;0,00;1538,00;769,00;769,00;Confirmée
+22/11/2026;15:00;;1DNH;"MAS2 – CPAM";Fès;"SALLE MAGHREB EL FASSI";"1er aide arbitre";"Temtam Hicham";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;15:00;;1DNH;"MAS2 – CPAM";Fès;"SALLE MAGHREB EL FASSI";Commissaire;"Rouka Mohamed";Kénitra;422;500,00;0,00;1133,00;566,50;566,50;Confirmée
+22/11/2026;15:00;;1DND;"KAC – WSS";Kénitra;"SALLE SAKNIA";Arbitre;"Elouaggadi Fatima";Salé;102;500,00;0,00;653,00;326,50;326,50;Confirmée
+22/11/2026;15:00;;1DND;"KAC – WSS";Kénitra;"SALLE SAKNIA";"1er aide arbitre";"Azzazi Iqbal";Salé;102;500,00;0,00;653,00;326,50;326,50;Confirmée
+22/11/2026;15:00;;1DND;"KAC – WSS";Kénitra;"SALLE SAKNIA";Commissaire;"Darif Redouane";Rabat;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+22/11/2026;15:00;;1DND;"ACMBB – IRL";Mohammedia;"SALLE IBN KHALDOUNE";Arbitre;"Aghmam Anwar";Temara;162;500,00;0,00;743,00;371,50;371,50;Confirmée
+22/11/2026;15:00;;1DND;"ACMBB – IRL";Mohammedia;"SALLE IBN KHALDOUNE";"1er aide arbitre";"Elmassoudi Hamza";Rabat;144;500,00;0,00;716,00;358,00;358,00;Confirmée
+22/11/2026;15:00;;1DND;"ACMBB – IRL";Mohammedia;"SALLE IBN KHALDOUNE";Commissaire;"ziyad mohammed";Kénitra;252;500,00;0,00;878,00;439,00;439,00;Confirmée
+22/11/2026;15:00;;1DND;"ASLL – AMBT";Larache;"SALLE MAGHREB EL JADID";Arbitre;"EL HAOULANI mohamed";Larache;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;15:00;;1DND;"ASLL – AMBT";Larache;"SALLE MAGHREB EL JADID";"1er aide arbitre";"Qzibar Abdenasser";Tanger;196;500,00;0,00;794,00;397,00;397,00;Confirmée
+22/11/2026;15:00;;1DND;"ASLL – AMBT";Larache;"SALLE MAGHREB EL JADID";Commissaire;"Boussetta chahinaz";Tétouan;252;500,00;0,00;878,00;439,00;439,00;Confirmée
+22/11/2026;15:00;;1DND;"OCS – OCY";Safi;"SALLE CARTING";Arbitre;"Karouani Ahmed";Safi;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;15:00;;1DND;"OCS – OCY";Safi;"SALLE CARTING";"1er aide arbitre";"Ettaousy Jaouad";Essaouira;268;500,00;0,00;902,00;451,00;451,00;Confirmée
+22/11/2026;15:00;;1DND;"OCS – OCY";Safi;"SALLE CARTING";Commissaire;"Mabrouk Aziz";Essaouira;268;500,00;0,00;902,00;451,00;451,00;Confirmée
+22/11/2026;15:00;;1DND;"CAK – CSE-BB";Khénifra;"SALLE OMNISPORTS";Arbitre;"Fahim Said";"Beni Mellal";272;500,00;0,00;908,00;454,00;454,00;Confirmée
+22/11/2026;15:00;;1DND;"CAK – CSE-BB";Khénifra;"SALLE OMNISPORTS";"1er aide arbitre";"mohammed boutmajjine";Khénifra;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;15:00;;1DND;"COJ – ASE";"El jadida";"SALLE MOHAMED EL FASSI";Arbitre;"naoum abdelaziz";"Sidi Bennour";156;500,00;0,00;734,00;367,00;367,00;Confirmée
+22/11/2026;15:00;;1DND;"COJ – ASE";"El jadida";"SALLE MOHAMED EL FASSI";"1er aide arbitre";"MOUNNA JALAL";"El jadida";0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;15:00;;1DND;"COJ – ASE";"El jadida";"SALLE MOHAMED EL FASSI";Commissaire;"raiss abdelaziz";"El jadida";0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;15:00;;1DND;"TAS – WAC";Casablanca;"SALLE COUVERTE AL KOUDIA";Arbitre;"LAHRIR Hicham";Rabat;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+22/11/2026;15:00;;1DND;"TAS – WAC";Casablanca;"SALLE COUVERTE AL KOUDIA";"1er aide arbitre";"hadoui mourad";Berrechid;80;500,00;0,00;620,00;310,00;310,00;Confirmée
+22/11/2026;15:00;;1DND;"TAS – WAC";Casablanca;"SALLE COUVERTE AL KOUDIA";Commissaire;"LAHRACH BOUCHaib";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+22/11/2026;15:00;;1DNH;"F2S – AMBT";Salé;"SALLE HAY ESSALAM";Arbitre;"EL MACHROUH YOUSSEF";Casablanca;212;500,00;0,00;818,00;409,00;409,00;Confirmée
+22/11/2026;15:00;;1DNH;"F2S – AMBT";Salé;"SALLE HAY ESSALAM";"1er aide arbitre";"OUAGAGUE MOHAMMED";Berrechid;272;500,00;0,00;908,00;454,00;454,00;Confirmée
+22/11/2026;15:00;;1DNH;"F2S – AMBT";Salé;"SALLE HAY ESSALAM";Commissaire;"AMELLAL KHALID";Kénitra;102;500,00;0,00;653,00;326,50;326,50;Confirmée
+22/11/2026;15:00;;DEXD;"AS FAR – ASG";Salé;"SALLE CENTRE SPORTIF DES FAR";Arbitre;"taik mohamMed";Kénitra;102;600,00;300,00;1053,00;676,50;376,50;Confirmée
+22/11/2026;15:00;;DEXD;"AS FAR – ASG";Salé;"SALLE CENTRE SPORTIF DES FAR";"1er aide arbitre";"Khabous Youssef";Kénitra;102;600,00;300,00;1053,00;676,50;376,50;Confirmée
+22/11/2026;15:00;;DEXD;"AS FAR – ASG";Salé;"SALLE CENTRE SPORTIF DES FAR";Commissaire;"dadda lahcen";Bouznika;318;600,00;300,00;1377,00;838,50;538,50;Confirmée
+22/11/2026;17:00;;1DNH;"SCCMBB – CMC";Mohammedia;"SALLE IBN KHALDOUN";Arbitre;"MIFTAH Yassine";"El jadida";254;500,00;0,00;881,00;440,50;440,50;Confirmée
+22/11/2026;17:00;;1DNH;"SCCMBB – CMC";Mohammedia;"SALLE IBN KHALDOUN";"1er aide arbitre";"fellah moad";Casablanca;62;500,00;0,00;593,00;296,50;296,50;Confirmée
+22/11/2026;17:00;;1DNH;"SCCMBB – CMC";Mohammedia;"SALLE IBN KHALDOUN";Commissaire;"CHLIF ABDELILAH";Casablanca;62;500,00;0,00;593,00;296,50;296,50;Confirmée
+22/11/2026;17:00;;DEXD;"JOO – CSYG";Rabat;"SALLE IBN ROCHD";Arbitre;"BELHAJ Achraf";Casablanca;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+22/11/2026;17:00;;DEXD;"JOO – CSYG";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"Chadil Bachir";Casablanca;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+22/11/2026;17:00;;DEXD;"JOO – CSYG";Rabat;"SALLE IBN ROCHD";Commissaire;"Abdelkrim Garjmi";Casablanca;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+22/11/2026;17:00;;DEXD;"CODM – KACM";Meknès;"SALLE AL MASSIRA";Arbitre;"Drissi Mohammed";Rabat;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+22/11/2026;17:00;;DEXD;"CODM – KACM";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"Mekkaoui alaoui Kamal";Salé;306;600,00;300,00;1359,00;829,50;529,50;Confirmée
+22/11/2026;17:00;;DEXD;"CODM – KACM";Meknès;"SALLE AL MASSIRA";Commissaire;"FERGAG ADIL";Fès;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+22/11/2026;19:00;;1DNH;"USDM – ASLL";Meknès;"SALLE AL MASSIRA";Arbitre;"Addi Imad";Casablanca;502;500,00;0,00;1253,00;626,50;626,50;Confirmée
+22/11/2026;19:00;;1DNH;"USDM – ASLL";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"Ellouizi Ismail";Kénitra;324;500,00;0,00;986,00;493,00;493,00;Confirmée
+22/11/2026;19:00;;1DNH;"USDM – ASLL";Meknès;"SALLE AL MASSIRA";Commissaire;"Hanafi Nezha";Meknès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+23/11/2026;18:00;;DEXH;"KACM – WAC";Marrakech;"SALLE ZERKTOUNI";Arbitre;"Akaskous Khadija";Essaouira;350;600,00;300,00;1425,00;862,50;562,50;Confirmée
+23/11/2026;18:00;;DEXH;"KACM – WAC";Marrakech;"SALLE ZERKTOUNI";"1er aide arbitre";"Saoud faical";Agadir;538;600,00;300,00;1707,00;1003,50;703,50;Confirmée
+23/11/2026;18:00;;DEXH;"KACM – WAC";Marrakech;"SALLE ZERKTOUNI";"2ème aide arbitre";"elhif soufiane";Agadir;538;600,00;300,00;1707,00;1003,50;703,50;Confirmée
+23/11/2026;18:00;;DEXH;"KACM – WAC";Marrakech;"SALLE ZERKTOUNI";Commissaire;"Allali Mustapha";Marrakech;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+23/11/2026;19:00;;DEXH;"CODM – ASE";Meknès;"SALLE AL MASSIRA";Arbitre;"Ben khadra Asmae";Salé;306;600,00;300,00;1359,00;829,50;529,50;Confirmée
+23/11/2026;19:00;;DEXH;"CODM – ASE";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"Serghini Amine";Mohammedia;456;600,00;300,00;1584,00;942,00;642,00;Confirmée
+23/11/2026;19:00;;DEXH;"CODM – ASE";Meknès;"SALLE AL MASSIRA";"2ème aide arbitre";"Mourad Moulni";Rabat;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+23/11/2026;19:00;;DEXH;"CODM – ASE";Meknès;"SALLE AL MASSIRA";Commissaire;"Benchrif Benaissa";Rabat;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+27/11/2026;19:00;;DEXH;"IRT – ASC";Tanger;"SALLE ZIATEN";Arbitre;"Ben khadra Asmae";Salé;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+27/11/2026;19:00;;DEXH;"IRT – ASC";Tanger;"SALLE ZIATEN";"1er aide arbitre";"Mourad Moulni";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+27/11/2026;19:00;;DEXH;"IRT – ASC";Tanger;"SALLE ZIATEN";"2ème aide arbitre";"BERRAD OUSSAMA";Rabat;520;600,00;300,00;1680,00;990,00;690,00;Confirmée
+27/11/2026;19:00;;DEXH;"IRT – ASC";Tanger;"SALLE ZIATEN";Commissaire;"El-Badaoui amine";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+28/11/2026;15:00;;1DNH;"MAS2 – CRN";Fès;"SALLE MAGHREB EL FASSI";Arbitre;"Mekkaoui alaoui Kamal";Salé;414;500,00;0,00;1121,00;560,50;560,50;Confirmée
+28/11/2026;15:00;;1DNH;"MAS2 – CRN";Fès;"SALLE MAGHREB EL FASSI";"1er aide arbitre";"Menny Samir";Errachidia;692;500,00;0,00;1538,00;769,00;769,00;Confirmée
+28/11/2026;15:00;;1DNH;"MAS2 – CRN";Fès;"SALLE MAGHREB EL FASSI";Commissaire;"MASSAOUDI CHAOUKI";Meknès;146;500,00;0,00;719,00;359,50;359,50;Confirmée
+28/11/2026;15:00;;1DNH;"OCK – CSBA";Khouribga;"SALLE AL AMAL";Arbitre;"Khaled Ilias";"Beni Mellal";192;500,00;0,00;788,00;394,00;394,00;Confirmée
+28/11/2026;15:00;;1DNH;"OCK – CSBA";Khouribga;"SALLE AL AMAL";"1er aide arbitre";"fellah moad";Casablanca;240;500,00;0,00;860,00;430,00;430,00;Confirmée
+28/11/2026;15:00;;1DNH;"OCK – CSBA";Khouribga;"SALLE AL AMAL";Commissaire;"RAISS Mhamed";"Beni Mellal";192;500,00;0,00;788,00;394,00;394,00;Confirmée
+28/11/2026;15:00;;1DND;"KAC – ACMBB";Kénitra;"SALLE LA VILLE HAUT";Arbitre;"Drissi Mohammed";Rabat;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+28/11/2026;15:00;;1DND;"KAC – ACMBB";Kénitra;"SALLE LA VILLE HAUT";"1er aide arbitre";"Elidrissi elbouanani Oussama";Rabat;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+28/11/2026;15:00;;1DND;"KAC – ACMBB";Kénitra;"SALLE LA VILLE HAUT";Commissaire;"dadda lahcen";Bouznika;402;500,00;0,00;1103,00;551,50;551,50;Confirmée
+28/11/2026;15:00;;1DND;"AJSS – COJ";Settat;"SALLE OMNISPORTS";Arbitre;"EL ASSAL Ahmed";"El jadida";220;500,00;0,00;830,00;415,00;415,00;Confirmée
+28/11/2026;15:00;;1DND;"AJSS – COJ";Settat;"SALLE OMNISPORTS";"1er aide arbitre";"El Kassiri Youssef";"El jadida";220;500,00;0,00;830,00;415,00;415,00;Confirmée
+28/11/2026;15:00;;1DND;"AJSS – COJ";Settat;"SALLE OMNISPORTS";Commissaire;"Abdelkrim Garjmi";Casablanca;140;500,00;0,00;710,00;355,00;355,00;Confirmée
+28/11/2026;17:00;;1DNH;"ASLL – JOO";Larache;"SALLE MAGHREB EL JADID";Arbitre;"Midoul Karim";Tanger;196;500,00;0,00;794,00;397,00;397,00;Confirmée
+28/11/2026;17:00;;1DNH;"ASLL – JOO";Larache;"SALLE MAGHREB EL JADID";"1er aide arbitre";"Hamama Ahmed";Salé;362;500,00;0,00;1043,00;521,50;521,50;Confirmée
+28/11/2026;17:00;;1DNH;"ASLL – JOO";Larache;"SALLE MAGHREB EL JADID";Commissaire;"Benchrif Benaissa";Rabat;350;500,00;0,00;1025,00;512,50;512,50;Confirmée
+28/11/2026;17:00;;DEXH;"MTB – KACM";Tanger;"SALLE ZIATEN";Arbitre;"radouane Hatim";Fès;584;600,00;300,00;1776,00;1038,00;738,00;Confirmée
+28/11/2026;17:00;;DEXH;"MTB – KACM";Tanger;"SALLE ZIATEN";"1er aide arbitre";"Serghini Amine";Mohammedia;630;600,00;300,00;1845,00;1072,50;772,50;Confirmée
+28/11/2026;17:00;;DEXH;"MTB – KACM";Tanger;"SALLE ZIATEN";"2ème aide arbitre";"Oueld chaib Mohamed yassine";Larache;196;600,00;300,00;1194,00;747,00;447,00;Confirmée
+28/11/2026;17:00;;DEXH;"MTB – KACM";Tanger;"SALLE ZIATEN";Commissaire;"mdarhri alaoui driss";Kénitra;434;600,00;300,00;1551,00;925,50;625,50;Confirmée
+28/11/2026;17:00;;DEXH;"RSB – CODM";Berkane;"SALLE MOULAY EL HASSAN";Arbitre;"SIDKI MOHAMED";Nouaceur;1322;600,00;300,00;2883,00;1591,50;1291,50;Confirmée
+28/11/2026;17:00;;DEXH;"RSB – CODM";Berkane;"SALLE MOULAY EL HASSAN";"1er aide arbitre";"Bennouna Hicham";Nouaceur;1322;600,00;300,00;2883,00;1591,50;1291,50;Confirmée
+28/11/2026;17:00;;DEXH;"RSB – CODM";Berkane;"SALLE MOULAY EL HASSAN";"2ème aide arbitre";"Elberkoussi Hassan";Rabat;1074;600,00;300,00;2511,00;1405,50;1105,50;Confirmée
+28/11/2026;17:00;;DEXH;"RSB – CODM";Berkane;"SALLE MOULAY EL HASSAN";Commissaire;"Alidrissi Mustapha";Nador;172;600,00;300,00;1158,00;729,00;429,00;Confirmée
+28/11/2026;18:00;;1DNH;"RSS – WSC";Settat;"SALLE OMNISPORTS";Arbitre;"BOUZIANE AZIZ";Salé;352;500,00;0,00;1028,00;514,00;514,00;Confirmée
+28/11/2026;18:00;;1DNH;"RSS – WSC";Settat;"SALLE OMNISPORTS";"1er aide arbitre";"Mohammed oubrahim Badr";Salé;352;500,00;0,00;1028,00;514,00;514,00;Confirmée
+28/11/2026;18:00;;1DNH;"RSS – WSC";Settat;"SALLE OMNISPORTS";Commissaire;"Zouina Abdellah";Casablanca;140;500,00;0,00;710,00;355,00;355,00;Confirmée
+28/11/2026;18:00;;1DNH;"RDS – RCA";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"Fouad Elbahja";Salé;212;500,00;0,00;818,00;409,00;409,00;Confirmée
+28/11/2026;18:00;;1DNH;"RDS – RCA";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"Ellouizi Ismail";Kénitra;296;500,00;0,00;944,00;472,00;472,00;Confirmée
+28/11/2026;18:00;;1DNH;"RDS – RCA";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"EL OUAFI ABDELAZIZI";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+28/11/2026;18:00;;1DNH;"HUSA – OCY";Agadir;"SALLE ZERKTOUNI";Arbitre;"Akaskous Khadija";Essaouira;366;500,00;0,00;1049,00;524,50;524,50;Confirmée
+28/11/2026;18:00;;1DNH;"HUSA – OCY";Agadir;"SALLE ZERKTOUNI";"1er aide arbitre";"bakkas nasser";Agadir;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+28/11/2026;18:00;;1DNH;"HUSA – OCY";Agadir;"SALLE ZERKTOUNI";Commissaire;"TOUISSI HASSAN";Tiznit;210;500,00;0,00;815,00;407,50;407,50;Confirmée
+29/11/2026;13:00;;1DND;"CPAM – IRAN";Midelt;"SALLE OMNISPORTS";Arbitre;"KHACHANE OMAR";Tinghir;558;500,00;0,00;1337,00;668,50;668,50;Confirmée
+29/11/2026;13:00;;1DND;"CPAM – IRAN";Midelt;"SALLE OMNISPORTS";"1er aide arbitre";"ZOUBAIR NOUR-DINE";Tinjdad;450;500,00;0,00;1175,00;587,50;587,50;Confirmée
+29/11/2026;13:00;;1DND;"CPAM – IRAN";Midelt;"SALLE OMNISPORTS";Commissaire;"Lamrani Moulay cherif";Errachidia;296;500,00;0,00;944,00;472,00;472,00;Confirmée
+29/11/2026;13:30;;DEXD;"ASG – FUS";Berrechid;"SALLE MOULAY RACHID";Arbitre;"taik mohamMed";Kénitra;354;600,00;300,00;1431,00;865,50;565,50;Confirmée
+29/11/2026;13:30;;DEXD;"ASG – FUS";Berrechid;"SALLE MOULAY RACHID";"1er aide arbitre";"Bendaoud Yassine";Marrakech;576;600,00;300,00;1764,00;1032,00;732,00;Confirmée
+29/11/2026;13:30;;DEXD;"ASG – FUS";Berrechid;"SALLE MOULAY RACHID";Commissaire;"Atef Fatima";Casablanca;80;600,00;300,00;1020,00;660,00;360,00;Confirmée
+29/11/2026;14:00;;1DND;"WSS – ASLL";Sefrou;"SALLE OMNISPORTS";Arbitre;"Omar Kettani";Fès;70;500,00;0,00;605,00;302,50;302,50;Confirmée
+29/11/2026;14:00;;1DND;"WSS – ASLL";Sefrou;"SALLE OMNISPORTS";"1er aide arbitre";"TAZI YOUSSEF";Fès;70;500,00;0,00;605,00;302,50;302,50;Confirmée
+29/11/2026;14:00;;1DND;"WSS – ASLL";Sefrou;"SALLE OMNISPORTS";Commissaire;"Hanafi Nezha";Meknès;198;500,00;0,00;797,00;398,50;398,50;Confirmée
+29/11/2026;15:00;;1DND;"MAS – USTaza";Fès;"SALLE MAGHREB EL FASSI";Arbitre;"Temtam Hicham";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;15:00;;1DND;"MAS – USTaza";Fès;"SALLE MAGHREB EL FASSI";"1er aide arbitre";"El kaf Hicham";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;15:00;;1DND;"MAS – USTaza";Fès;"SALLE MAGHREB EL FASSI";Commissaire;"Khalid Yousfi";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;15:00;;1DNH;"USER – ACB";Errachidia;"SALLE OMNISPORTS";Arbitre;"Filali Mouhim Youssef";Fès;692;500,00;0,00;1538,00;769,00;769,00;Confirmée
+29/11/2026;15:00;;1DNH;"USER – ACB";Errachidia;"SALLE OMNISPORTS";"1er aide arbitre";"HACHAMI zakariya";Meknès;676;500,00;0,00;1514,00;757,00;757,00;Confirmée
+29/11/2026;15:00;;1DNH;"USER – ACB";Errachidia;"SALLE OMNISPORTS";Commissaire;"ABIDI Lahcen";Errachidia;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;15:00;;1DNH;"CPAM – FAS";Midelt;"SALLE OMNISPORTS";Arbitre;"Trabakha mounir";Taza;608;500,00;0,00;1412,00;706,00;706,00;Confirmée
+29/11/2026;15:00;;1DNH;"CPAM – FAS";Midelt;"SALLE OMNISPORTS";"1er aide arbitre";"KADDOURI NABIL";Taza;608;500,00;0,00;1412,00;706,00;706,00;Confirmée
+29/11/2026;15:00;;1DNH;"CPAM – FAS";Midelt;"SALLE OMNISPORTS";Commissaire;"Lamrani Moulay cherif";Errachidia;296;500,00;0,00;944,00;472,00;472,00;Confirmée
+29/11/2026;15:00;;1DNH;"ASCEBB – ACSMM";Smara;"SALLE OMNISPORTS";Arbitre;"Laroussi Mohammed";Smara;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;15:00;;1DNH;"ASCEBB – ACSMM";Smara;"SALLE OMNISPORTS";"1er aide arbitre";"naoui fouad";Guelmim;714;500,00;0,00;1571,00;785,50;785,50;Confirmée
+29/11/2026;15:00;;1DNH;"ASCEBB – ACSMM";Smara;"SALLE OMNISPORTS";Commissaire;"el alaoui anass";Tantan;456;500,00;0,00;1184,00;592,00;592,00;Confirmée
+29/11/2026;15:00;;1DND;"AMBT – IRL";Mdiq;"SALLE LALLA KHADIJA";Arbitre;"rahban youssef";Tanger;160;500,00;0,00;740,00;370,00;370,00;Confirmée
+29/11/2026;15:00;;1DND;"AMBT – IRL";Mdiq;"SALLE LALLA KHADIJA";"1er aide arbitre";"El merdi Abdesalam";Tétouan;26;500,00;0,00;539,00;269,50;269,50;Confirmée
+29/11/2026;15:00;;1DND;"AMBT – IRL";Mdiq;"SALLE LALLA KHADIJA";Commissaire;"Lahsissene Anas";Tétouan;26;500,00;0,00;539,00;269,50;269,50;Confirmée
+29/11/2026;15:00;;1DND;"ACSMM – OCS";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";Arbitre;"Ettaousy Jaouad";Essaouira;350;500,00;0,00;1025,00;512,50;512,50;Confirmée
+29/11/2026;15:00;;1DND;"ACSMM – OCS";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";"1er aide arbitre";"Chrif Bouchra";"Ben Guerir";152;500,00;0,00;728,00;364,00;364,00;Confirmée
+29/11/2026;15:00;;1DND;"ACSMM – OCS";Marrakech;"SALLE MOULAY RACHID-DAOUDIAT";Commissaire;"BEZZARI Mustapha";Youssoufia;242;500,00;0,00;863,00;431,50;431,50;Confirmée
+29/11/2026;15:00;;1DND;"TAS – CAK";Casablanca;"SALLE COUVERTE AL KOUDIA";Arbitre;"hadoui mourad";Berrechid;80;500,00;0,00;620,00;310,00;310,00;Confirmée
+29/11/2026;15:00;;1DND;"TAS – CAK";Casablanca;"SALLE COUVERTE AL KOUDIA";"1er aide arbitre";"Chadil Bachir";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;15:00;;1DND;"TAS – CAK";Casablanca;"SALLE COUVERTE AL KOUDIA";Commissaire;"raiss abdelaziz";"El jadida";244;500,00;0,00;866,00;433,00;433,00;Confirmée
+29/11/2026;15:00;;1DND;"WAC – RCOZ";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"LAHRIR Hicham";Rabat;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+29/11/2026;15:00;;1DND;"WAC – RCOZ";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"Costo Youssef";Rabat;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+29/11/2026;15:00;;1DND;"WAC – RCOZ";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"ziyad mohammed";Kénitra;296;500,00;0,00;944,00;472,00;472,00;Confirmée
+29/11/2026;15:00;;1DNH;"F2S – KAC";Salé;"SALLE HAY ESSALAM";Arbitre;"Addi Imad";Casablanca;212;500,00;0,00;818,00;409,00;409,00;Confirmée
+29/11/2026;15:00;;1DNH;"F2S – KAC";Salé;"SALLE HAY ESSALAM";"1er aide arbitre";"Fanidi Hamza";Casablanca;212;500,00;0,00;818,00;409,00;409,00;Confirmée
+29/11/2026;15:00;;1DNH;"F2S – KAC";Salé;"SALLE HAY ESSALAM";Commissaire;"Boussetta chahinaz";Tétouan;548;500,00;0,00;1322,00;661,00;661,00;Confirmée
+29/11/2026;15:00;;DEXH;"ASE – MAS";Essaouira;"SALLE OMNISPORTS";Arbitre;"Saoud faical";Agadir;366;600,00;300,00;1449,00;874,50;574,50;Confirmée
+29/11/2026;15:00;;DEXH;"ASE – MAS";Essaouira;"SALLE OMNISPORTS";"1er aide arbitre";"Tizi Brahim";Agadir;366;600,00;300,00;1449,00;874,50;574,50;Confirmée
+29/11/2026;15:00;;DEXH;"ASE – MAS";Essaouira;"SALLE OMNISPORTS";"2ème aide arbitre";"elhif soufiane";Agadir;366;600,00;300,00;1449,00;874,50;574,50;Confirmée
+29/11/2026;15:00;;DEXH;"ASE – MAS";Essaouira;"SALLE OMNISPORTS";Commissaire;"Mabrouk Aziz";Essaouira;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+29/11/2026;16:00;;1DNH;"SCCMBB – COJ";Mohammedia;"SALLE IBN KHALDOUN";Arbitre;"BELHAJ ABDELLATIF";Rabat;144;500,00;0,00;716,00;358,00;358,00;Confirmée
+29/11/2026;16:00;;1DNH;"SCCMBB – COJ";Mohammedia;"SALLE IBN KHALDOUN";"1er aide arbitre";"Salek Khalid";Rabat;144;500,00;0,00;716,00;358,00;358,00;Confirmée
+29/11/2026;16:00;;1DNH;"SCCMBB – COJ";Mohammedia;"SALLE IBN KHALDOUN";Commissaire;"LAHRACH BOUCHaib";Casablanca;62;500,00;0,00;593,00;296,50;296,50;Confirmée
+29/11/2026;16:00;;DEXD;"MTB – AS FAR";Tanger;"SALLE ZIATEN";Arbitre;"Tamditi Ihab";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+29/11/2026;16:00;;DEXD;"MTB – AS FAR";Tanger;"SALLE ZIATEN";"1er aide arbitre";"ELMAILOUDI MOUNSIF";Tanger;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+29/11/2026;16:00;;DEXD;"MTB – AS FAR";Tanger;"SALLE ZIATEN";Commissaire;"El amrani Moula hicham";Kénitra;434;600,00;300,00;1551,00;925,50;625,50;Confirmée
+29/11/2026;17:00;;1DNH;"CMC – AWIS";Casablanca;"SALLE KOUDIA";Arbitre;"MIFTAH Yassine";"El jadida";244;500,00;0,00;866,00;433,00;433,00;Confirmée
+29/11/2026;17:00;;1DNH;"CMC – AWIS";Casablanca;"SALLE KOUDIA";"1er aide arbitre";"OUAGAGUE MOHAMMED";Berrechid;80;500,00;0,00;620,00;310,00;310,00;Confirmée
+29/11/2026;17:00;;1DNH;"CMC – AWIS";Casablanca;"SALLE KOUDIA";Commissaire;"MOSTAFA Khantour";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;17:00;;1DND;"USF – AJBB";Fès;"SALLE 11 JANVIER";Arbitre;"ouhmid Mohamed";Meknès;146;500,00;0,00;719,00;359,50;359,50;Confirmée
+29/11/2026;17:00;;1DND;"USF – AJBB";Fès;"SALLE 11 JANVIER";"1er aide arbitre";"Zerkouni Hamza";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;17:00;;1DND;"USF – AJBB";Fès;"SALLE 11 JANVIER";Commissaire;"FERGAG ADIL";Fès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;17:00;;1DND;"ASE – OCY";Essaouira;"SALLE OMNISPORTS";Arbitre;"Ettari Noureddine";Essaouira;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;17:00;;1DND;"ASE – OCY";Essaouira;"SALLE OMNISPORTS";"1er aide arbitre";"AIT khouya Ali ABDESSAMAD";Marrakech;350;500,00;0,00;1025,00;512,50;512,50;Confirmée
+29/11/2026;17:00;;1DND;"ASE – OCY";Essaouira;"SALLE OMNISPORTS";Commissaire;"Mabrouk Aziz";Essaouira;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;17:00;;1DND;"WSC – CSE-BB";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"OUSKIOU JAOUAD";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;17:00;;1DND;"WSC – CSE-BB";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"NASRADDINE OTHMAN";Nouaceur;70;500,00;0,00;605,00;302,50;302,50;Confirmée
+29/11/2026;17:00;;1DND;"WSC – CSE-BB";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"UALD LAMKADDAM MIMOUN";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+29/11/2026;17:00;;1DNH;"AMBT – MSR";Mdiq;"SALLE LALLA KHADIJA";Arbitre;"Bakkioui oufrassi Chaouki";Tanger;160;500,00;0,00;740,00;370,00;370,00;Confirmée
+29/11/2026;17:00;;1DNH;"AMBT – MSR";Mdiq;"SALLE LALLA KHADIJA";"1er aide arbitre";"YASSIR ELACHHAB";Tanger;160;500,00;0,00;740,00;370,00;370,00;Confirmée
+29/11/2026;17:00;;1DNH;"AMBT – MSR";Mdiq;"SALLE LALLA KHADIJA";Commissaire;"El-Badaoui amine";Tétouan;26;500,00;0,00;539,00;269,50;269,50;Confirmée
+29/11/2026;17:00;;DEXD;"KACM – JOO";Marrakech;"SALLE ZERKTOUNI";Arbitre;"EL FALLAH Fatima ez-zahra";"El jadida";404;600,00;300,00;1506,00;903,00;603,00;Confirmée
+29/11/2026;17:00;;DEXD;"KACM – JOO";Marrakech;"SALLE ZERKTOUNI";"1er aide arbitre";"Rawdi Haitam";Essaouira;350;600,00;300,00;1425,00;862,50;562,50;Confirmée
+29/11/2026;17:00;;DEXD;"KACM – JOO";Marrakech;"SALLE ZERKTOUNI";Commissaire;"Allali Mustapha";Marrakech;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+29/11/2026;17:00;;DEXD;"ASC – IRT";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"MERZOUK Mohamed salim";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+29/11/2026;17:00;;DEXD;"ASC – IRT";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"Elouaggadi Fatima";Salé;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+29/11/2026;17:00;;DEXD;"ASC – IRT";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"DILMI ECHIKH";Salé;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+29/11/2026;17:00;;DEXD;"MAT – CODM";Tétouan;"SALLE TAIEB AL BAKKALI";Arbitre;"EL HAOULANI mohamed";Larache;252;600,00;300,00;1278,00;789,00;489,00;Confirmée
+29/11/2026;17:00;;DEXD;"MAT – CODM";Tétouan;"SALLE TAIEB AL BAKKALI";"1er aide arbitre";"Qzibar Abdenasser";Tanger;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+29/11/2026;17:00;;DEXD;"MAT – CODM";Tétouan;"SALLE TAIEB AL BAKKALI";Commissaire;"TAMDITI ABDESELAM";Chefchaouen;154;600,00;300,00;1131,00;715,50;415,50;Confirmée
+30/11/2026;19:00;;DEXH;"WAC – ASS";Casablanca;"SALLE COMPLEXE SPORTIF MED V";Arbitre;"Bouhabba Zouhir";Mohammedia;62;600,00;300,00;993,00;646,50;346,50;Confirmée
+30/11/2026;19:00;;DEXH;"WAC – ASS";Casablanca;"SALLE COMPLEXE SPORTIF MED V";"1er aide arbitre";"Driouach Imad";Rabat;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+30/11/2026;19:00;;DEXH;"WAC – ASS";Casablanca;"SALLE COMPLEXE SPORTIF MED V";"2ème aide arbitre";"BELAKHDAR MOHAMMED";Essaouira;720;600,00;300,00;1980,00;1140,00;840,00;Confirmée
+30/11/2026;19:00;;DEXH;"WAC – ASS";Casablanca;"SALLE COMPLEXE SPORTIF MED V";Commissaire;"CHLIF ABDELILAH";Casablanca;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+05/12/2026;16:00;;DEXD;"CSYG – MTB";"Sidi Slimane";"SALLE OMNISPORTS";Arbitre;"Benmoussa Mourad";Rabat;236;600,00;300,00;1254,00;777,00;477,00;Confirmée
+05/12/2026;16:00;;DEXD;"CSYG – MTB";"Sidi Slimane";"SALLE OMNISPORTS";"1er aide arbitre";"LAHRIR Hicham";Rabat;236;600,00;300,00;1254,00;777,00;477,00;Confirmée
+05/12/2026;16:00;;DEXD;"CSYG – MTB";"Sidi Slimane";"SALLE OMNISPORTS";Commissaire;"BAHADI SAID";Kénitra;238;600,00;300,00;1257,00;778,50;478,50;Confirmée
+05/12/2026;16:00;;DEXH;"CODM – FUS";Meknès;"SALLE AL MASSIRA";Arbitre;"Serghini Amine";Mohammedia;456;600,00;300,00;1584,00;942,00;642,00;Confirmée
+05/12/2026;16:00;;DEXH;"CODM – FUS";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"Mourad Moulni";Rabat;320;600,00;300,00;1380,00;840,00;540,00;Confirmée
+05/12/2026;16:00;;DEXH;"CODM – FUS";Meknès;"SALLE AL MASSIRA";"2ème aide arbitre";"Oueld chaib Mohamed yassine";Larache;584;600,00;300,00;1776,00;1038,00;738,00;Confirmée
+05/12/2026;16:00;;DEXH;"CODM – FUS";Meknès;"SALLE AL MASSIRA";Commissaire;"Rouka Mohamed";Kénitra;324;600,00;300,00;1386,00;843,00;543,00;Confirmée
+05/12/2026;17:00;;1DNH;"CRN – USER";Nador;"SALLE MOULAY EL HASSAN";Arbitre;"Omar Kettani";Fès;660;500,00;0,00;1490,00;745,00;745,00;Confirmée
+05/12/2026;17:00;;1DNH;"CRN – USER";Nador;"SALLE MOULAY EL HASSAN";"1er aide arbitre";"TAZI YOUSSEF";Fès;660;500,00;0,00;1490,00;745,00;745,00;Confirmée
+05/12/2026;17:00;;1DNH;"CRN – USER";Nador;"SALLE MOULAY EL HASSAN";Commissaire;"Alidrissi Mustapha";Nador;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+05/12/2026;17:00;;DEXH;"ASC – ASE";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Arbitre;"Driouach Imad";Rabat;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+05/12/2026;17:00;;DEXH;"ASC – ASE";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"1er aide arbitre";"Lyazili Karim";Rabat;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+05/12/2026;17:00;;DEXH;"ASC – ASE";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";"2ème aide arbitre";"Fouad Elbahja";Salé;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+05/12/2026;17:00;;DEXH;"ASC – ASE";Casablanca;"SALLE DAR CHABAB DERB GHALLEF";Commissaire;"DILMI ECHIKH";Salé;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+05/12/2026;17:00;;1DNH;"KAC – ASLL";Kénitra;"SALLE SAKNIA";Arbitre;"SIDKI MOHAMED";Nouaceur;366;500,00;0,00;1049,00;524,50;524,50;Confirmée
+05/12/2026;17:00;;1DNH;"KAC – ASLL";Kénitra;"SALLE SAKNIA";"1er aide arbitre";"Filali Mouhim Youssef";Fès;422;500,00;0,00;1133,00;566,50;566,50;Confirmée
+05/12/2026;17:00;;1DNH;"KAC – ASLL";Kénitra;"SALLE SAKNIA";Commissaire;"dadda lahcen";Bouznika;402;500,00;0,00;1103,00;551,50;551,50;Confirmée
+05/12/2026;17:00;;DEXH;"ASS – MTB";Salé;"SALLE BOUAZZAOUI";Arbitre;"EL FALLAH Fatima ez-zahra";"El jadida";390;600,00;300,00;1485,00;892,50;592,50;Confirmée
+05/12/2026;17:00;;DEXH;"ASS – MTB";Salé;"SALLE BOUAZZAOUI";"1er aide arbitre";"BELHAJ Achraf";Casablanca;212;600,00;300,00;1218,00;759,00;459,00;Confirmée
+05/12/2026;17:00;;DEXH;"ASS – MTB";Salé;"SALLE BOUAZZAOUI";"2ème aide arbitre";"Ellouizi Ismail";Kénitra;102;600,00;300,00;1053,00;676,50;376,50;Confirmée
+05/12/2026;17:00;;DEXH;"ASS – MTB";Salé;"SALLE BOUAZZAOUI";Commissaire;"mdarhri alaoui driss";Kénitra;102;600,00;300,00;1053,00;676,50;376,50;Confirmée
+05/12/2026;18:00;;1DNH;"WSC – RDS";Casablanca;"SALLE HASSAN EL HIRES";Arbitre;"Bouhabba Zouhir";Mohammedia;62;500,00;0,00;593,00;296,50;296,50;Confirmée
+05/12/2026;18:00;;1DNH;"WSC – RDS";Casablanca;"SALLE HASSAN EL HIRES";"1er aide arbitre";"Salek Khalid";Rabat;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+05/12/2026;18:00;;1DNH;"WSC – RDS";Casablanca;"SALLE HASSAN EL HIRES";Commissaire;"Hatim Mohamed";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+05/12/2026;19:00;;1DNH;"AWIS – SCCMBB";"Tit Mellil";"SALLE COUVERTE TIT MELLIL";Arbitre;"Ben khadra Asmae";Salé;238;500,00;0,00;857,00;428,50;428,50;Confirmée
+05/12/2026;19:00;;1DNH;"AWIS – SCCMBB";"Tit Mellil";"SALLE COUVERTE TIT MELLIL";"1er aide arbitre";"BERRAD OUSSAMA";Rabat;232;500,00;0,00;848,00;424,00;424,00;Confirmée
+05/12/2026;19:00;;1DNH;"AWIS – SCCMBB";"Tit Mellil";"SALLE COUVERTE TIT MELLIL";Commissaire;"Abdelkrim Garjmi";Casablanca;26;500,00;0,00;539,00;269,50;269,50;Confirmée
+05/12/2026;20:00;;1DND;"CFB – WAC";Berrechid;"SALLE MOULAY RACHID";Arbitre;"EL ASSAL Ahmed";"El jadida";324;500,00;0,00;986,00;493,00;493,00;Confirmée
+05/12/2026;20:00;;1DND;"CFB – WAC";Berrechid;"SALLE MOULAY RACHID";"1er aide arbitre";"Hatim Khalid";Casablanca;80;500,00;0,00;620,00;310,00;310,00;Confirmée
+05/12/2026;20:00;;1DND;"CFB – WAC";Berrechid;"SALLE MOULAY RACHID";Commissaire;"Atef Fatima";Casablanca;80;500,00;0,00;620,00;310,00;310,00;Confirmée
+06/12/2026;12:00;;1DNH;"FAS – MAS2";Fès;"SALLE EL ADARISSA";Arbitre;"Bakkioui oufrassi Chaouki";Tanger;584;500,00;0,00;1376,00;688,00;688,00;Confirmée
+06/12/2026;12:00;;1DNH;"FAS – MAS2";Fès;"SALLE EL ADARISSA";"1er aide arbitre";"YASSIR ELACHHAB";Tanger;584;500,00;0,00;1376,00;688,00;688,00;Confirmée
+06/12/2026;12:00;;1DNH;"FAS – MAS2";Fès;"SALLE EL ADARISSA";Commissaire;"ziyad mohammed";Kénitra;422;500,00;0,00;1133,00;566,50;566,50;Confirmée
+06/12/2026;14:00;;1DND;"RCOZ – TAS";"Oued Zem";"SALLE MOULAY EL HASSAN";Arbitre;"Mtilk Ayoub";Demnate;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+06/12/2026;14:00;;1DND;"RCOZ – TAS";"Oued Zem";"SALLE MOULAY EL HASSAN";"1er aide arbitre";"OUAGAGUE MOHAMMED";Berrechid;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+06/12/2026;14:00;;1DND;"RCOZ – TAS";"Oued Zem";"SALLE MOULAY EL HASSAN";Commissaire;"LAHRACH BOUCHaib";Casablanca;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+06/12/2026;15:00;;1DND;"CAK – WSC";Khénifra;"SALLE OMNISPORTS";Arbitre;"ouhmid Mohamed";Meknès;290;500,00;0,00;935,00;467,50;467,50;Confirmée
+06/12/2026;15:00;;1DND;"CAK – WSC";Khénifra;"SALLE OMNISPORTS";"1er aide arbitre";"Temtam Hicham";Fès;356;500,00;0,00;1034,00;517,00;517,00;Confirmée
+06/12/2026;15:00;;1DND;"CAK – WSC";Khénifra;"SALLE OMNISPORTS";Commissaire;"RAISS Mhamed";"Beni Mellal";272;500,00;0,00;908,00;454,00;454,00;Confirmée
+06/12/2026;15:00;;1DNH;"USDM – AMBT";Meknès;"SALLE AL MASSIRA";Arbitre;"Malki Moulay Hafid";Errachidia;676;500,00;0,00;1514,00;757,00;757,00;Confirmée
+06/12/2026;15:00;;1DNH;"USDM – AMBT";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"Menny Samir";Errachidia;676;500,00;0,00;1514,00;757,00;757,00;Confirmée
+06/12/2026;15:00;;1DNH;"USDM – AMBT";Meknès;"SALLE AL MASSIRA";Commissaire;"Hanafi Nezha";Meknès;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+06/12/2026;15:00;;1DNH;"MSR – F2S";Rabat;"SALLE AL MAMOUNE";Arbitre;"Elberkoussi Hassan";Rabat;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+06/12/2026;15:00;;1DNH;"MSR – F2S";Rabat;"SALLE AL MAMOUNE";"1er aide arbitre";"Fanidi Hamza";Casablanca;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+06/12/2026;15:00;;1DNH;"MSR – F2S";Rabat;"SALLE AL MAMOUNE";Commissaire;"MOSTAFA Khantour";Casablanca;206;500,00;0,00;809,00;404,50;404,50;Confirmée
+06/12/2026;15:00;;DEXD;"FUS – AS FAR";Rabat;"SALLE IBN ROCHD";Arbitre;"BERRAD OUSSAMA";Rabat;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+06/12/2026;15:00;;DEXD;"FUS – AS FAR";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"EL HAOULANI mohamed";Larache;350;600,00;300,00;1425,00;862,50;562,50;Confirmée
+06/12/2026;15:00;;DEXD;"FUS – AS FAR";Rabat;"SALLE IBN ROCHD";Commissaire;"Khalid Yousfi";Fès;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+06/12/2026;15:00;;DEXD;"IRT – ASG";Tanger;"SALLE ZIATEN";Arbitre;"Khabous Youssef";Kénitra;434;600,00;300,00;1551,00;925,50;625,50;Confirmée
+06/12/2026;15:00;;DEXD;"IRT – ASG";Tanger;"SALLE ZIATEN";"1er aide arbitre";"Elouaggadi Fatima";Salé;492;600,00;300,00;1638,00;969,00;669,00;Confirmée
+06/12/2026;15:00;;DEXD;"IRT – ASG";Tanger;"SALLE ZIATEN";Commissaire;"El-Badaoui amine";Tétouan;146;600,00;300,00;1119,00;709,50;409,50;Confirmée
+06/12/2026;16:00;;1DNH;"ASA – CPAM";"Al Hoceima";"SALLE 3 MARS";Arbitre;"Trabakha mounir";Taza;340;500,00;0,00;1010,00;505,00;505,00;Confirmée
+06/12/2026;16:00;;1DNH;"ASA – CPAM";"Al Hoceima";"SALLE 3 MARS";"1er aide arbitre";"KADDOURI NABIL";Taza;340;500,00;0,00;1010,00;505,00;505,00;Confirmée
+06/12/2026;16:00;;1DNH;"ASA – CPAM";"Al Hoceima";"SALLE 3 MARS";Commissaire;"ZEMANI SAMIR";Nador;272;500,00;0,00;908,00;454,00;454,00;Confirmée
+06/12/2026;17:00;;1DNH;"COJ – RSS";Rabat;"SALLE IBN ROCHD";Arbitre;"Aitaziza Abdellatif";Salé;28;500,00;0,00;542,00;271,00;271,00;Confirmée
+06/12/2026;17:00;;1DNH;"COJ – RSS";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"taik mohamMed";Kénitra;114;500,00;0,00;671,00;335,50;335,50;Confirmée
+06/12/2026;17:00;;1DNH;"COJ – RSS";Rabat;"SALLE IBN ROCHD";Commissaire;"ELM MASSOUDI ABDERRAZZAK";Rabat;0;500,00;0,00;500,00;250,00;250,00;Confirmée
+06/12/2026;18:00;;DEXD;"CODM – ASC";Meknès;"SALLE AL MASSIRA";Arbitre;"Tamditi Ihab";Tétouan;548;600,00;300,00;1722,00;1011,00;711,00;Confirmée
+06/12/2026;18:00;;DEXD;"CODM – ASC";Meknès;"SALLE AL MASSIRA";"1er aide arbitre";"Qzibar Abdenasser";Tanger;550;600,00;300,00;1725,00;1012,50;712,50;Confirmée
+06/12/2026;18:00;;DEXD;"CODM – ASC";Meknès;"SALLE AL MASSIRA";Commissaire;"El amrani Moula hicham";Kénitra;324;600,00;300,00;1386,00;843,00;543,00;Confirmée
+06/12/2026;19:00;;DEXD;"JOO – MAT";Rabat;"SALLE IBN ROCHD";Arbitre;"MERZOUK Mohamed salim";Casablanca;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+06/12/2026;19:00;;DEXD;"JOO – MAT";Rabat;"SALLE IBN ROCHD";"1er aide arbitre";"Addi Imad";Casablanca;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+06/12/2026;19:00;;DEXD;"JOO – MAT";Rabat;"SALLE IBN ROCHD";Commissaire;"EL OUAFI ABDELAZIZI";Casablanca;206;600,00;300,00;1209,00;754,50;454,50;Confirmée
+07/12/2026;18:00;;DEXH;"KACM – IRT";Marrakech;"SALLE ZERKTOUNI";Arbitre;"Saoud faical";Agadir;538;600,00;300,00;1707,00;1003,50;703,50;Confirmée
+07/12/2026;18:00;;DEXH;"KACM – IRT";Marrakech;"SALLE ZERKTOUNI";"1er aide arbitre";"Tizi Brahim";Agadir;538;600,00;300,00;1707,00;1003,50;703,50;Confirmée
+07/12/2026;18:00;;DEXH;"KACM – IRT";Marrakech;"SALLE ZERKTOUNI";"2ème aide arbitre";"Khaled Ilias";"Beni Mellal";402;600,00;300,00;1503,00;901,50;601,50;Confirmée
+07/12/2026;18:00;;DEXH;"KACM – IRT";Marrakech;"SALLE ZERKTOUNI";Commissaire;"Allali Mustapha";Marrakech;0;600,00;0,00;600,00;300,00;300,00;Confirmée
+07/12/2026;19:00;;DEXH;"MAS – RSB";Fès;"SALLE 11 JANVIER";Arbitre;"Bennouna Hicham";Nouaceur;688;600,00;300,00;1932,00;1116,00;816,00;Confirmée
+07/12/2026;19:00;;DEXH;"MAS – RSB";Fès;"SALLE 11 JANVIER";"1er aide arbitre";"EL MACHROUH YOUSSEF";Casablanca;626;600,00;300,00;1839,00;1069,50;769,50;Confirmée
+07/12/2026;19:00;;DEXH;"MAS – RSB";Fès;"SALLE 11 JANVIER";"2ème aide arbitre";"Drissi Mohammed";Rabat;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
+07/12/2026;19:00;;DEXH;"MAS – RSB";Fès;"SALLE 11 JANVIER";Commissaire;"Benchrif Benaissa";Rabat;432;600,00;300,00;1548,00;924,00;624,00;Confirmée
